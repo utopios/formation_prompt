@@ -1,0 +1,699 @@
+=== TICKET 001 ===
+Objet: Compte bloque - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 002 ===
+Objet: Non conformite lot - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 003 ===
+Objet: Demande de devis - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 004 ===
+Objet: Demande intervention - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 005 ===
+Objet: Livraison incomplete - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 006 ===
+Objet: Compte bloque - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 007 ===
+Objet: Demande de devis - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 008 ===
+Objet: Demande documentation - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 009 ===
+Objet: Compte bloque - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 010 ===
+Objet: Compte bloque - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 011 ===
+Objet: Livraison incomplete - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 012 ===
+Objet: Facture en double - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 013 ===
+Objet: Livraison incomplete - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 014 ===
+Objet: Demande de devis - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 015 ===
+Objet: Demande intervention - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 016 ===
+Objet: Non conformite lot - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 017 ===
+Objet: Demande RGPD - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 018 ===
+Objet: Demande intervention - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 019 ===
+Objet: Demande documentation - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 020 ===
+Objet: Demande RGPD - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 021 ===
+Objet: Demande RGPD - CK-14
+Bonjour,
+Demande concernant CK-14.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 022 ===
+Objet: Export donnees - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 023 ===
+Objet: Livraison incomplete - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 024 ===
+Objet: Export donnees - CB-22
+Bonjour,
+Demande concernant CB-22.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 025 ===
+Objet: Export donnees - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 026 ===
+Objet: Demande RGPD - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 027 ===
+Objet: Facture en double - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 028 ===
+Objet: Livraison incomplete - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 029 ===
+Objet: Export donnees - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 030 ===
+Objet: Demande de devis - CK-14
+Bonjour,
+Demande concernant CK-14.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 031 ===
+Objet: Livraison incomplete - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 032 ===
+Objet: Compte bloque - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 033 ===
+Objet: Demande intervention - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 034 ===
+Objet: Panne materiel - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Intervention technique.
+Merci.
+
+=== TICKET 035 ===
+Objet: Panne materiel - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Intervention technique.
+Merci.
+
+=== TICKET 036 ===
+Objet: Demande RGPD - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 037 ===
+Objet: Livraison incomplete - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 038 ===
+Objet: Demande intervention - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 039 ===
+Objet: Facture en double - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 040 ===
+Objet: Demande intervention - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 041 ===
+Objet: Livraison incomplete - CK-14
+Bonjour,
+Demande concernant CK-14.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 042 ===
+Objet: Compte bloque - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 043 ===
+Objet: Export donnees - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 044 ===
+Objet: Demande RGPD - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 045 ===
+Objet: Export donnees - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 046 ===
+Objet: Panne materiel - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Intervention technique.
+Merci.
+
+=== TICKET 047 ===
+Objet: Facture en double - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 048 ===
+Objet: Non conformite lot - CK-14
+Bonjour,
+Demande concernant CK-14.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 049 ===
+Objet: Demande RGPD - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 050 ===
+Objet: Export donnees - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 051 ===
+Objet: Demande intervention - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 052 ===
+Objet: Demande RGPD - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 053 ===
+Objet: Compte bloque - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 054 ===
+Objet: Compte bloque - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 055 ===
+Objet: Demande documentation - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 056 ===
+Objet: Demande intervention - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 057 ===
+Objet: Demande de devis - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 058 ===
+Objet: Facture en double - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 059 ===
+Objet: Demande RGPD - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 060 ===
+Objet: Demande intervention - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 061 ===
+Objet: Facture en double - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Annuler le doublon.
+Merci.
+
+=== TICKET 062 ===
+Objet: Livraison incomplete - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 063 ===
+Objet: Livraison incomplete - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 064 ===
+Objet: Livraison incomplete - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 065 ===
+Objet: Compte bloque - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 066 ===
+Objet: Livraison incomplete - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 067 ===
+Objet: Compte bloque - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 068 ===
+Objet: Demande documentation - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 069 ===
+Objet: Demande documentation - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 070 ===
+Objet: Export donnees - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Fournir export CSV.
+Merci.
+
+=== TICKET 071 ===
+Objet: Demande documentation - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 072 ===
+Objet: Demande intervention - CB-22
+Bonjour,
+Demande concernant CB-22.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 073 ===
+Objet: Non conformite lot - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 074 ===
+Objet: Demande de devis - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 075 ===
+Objet: Non conformite lot - ST-500
+Bonjour,
+Demande concernant ST-500.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 076 ===
+Objet: Panne materiel - SW-21
+Bonjour,
+Demande concernant SW-21.
+Action attendue: Intervention technique.
+Merci.
+
+=== TICKET 077 ===
+Objet: Non conformite lot - B-770
+Bonjour,
+Demande concernant B-770.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 078 ===
+Objet: Demande de devis - CK-14
+Bonjour,
+Demande concernant CK-14.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 079 ===
+Objet: Livraison incomplete - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 080 ===
+Objet: Demande RGPD - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 081 ===
+Objet: Demande documentation - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 082 ===
+Objet: Livraison incomplete - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 083 ===
+Objet: Compte bloque - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 084 ===
+Objet: Non conformite lot - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 085 ===
+Objet: Demande de devis - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 086 ===
+Objet: Compte bloque - CB-22
+Bonjour,
+Demande concernant CB-22.
+Action attendue: Reset mot de passe.
+Merci.
+
+=== TICKET 087 ===
+Objet: Non conformite lot - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 088 ===
+Objet: Demande RGPD - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Fournir donnees personnelles.
+Merci.
+
+=== TICKET 089 ===
+Objet: Non conformite lot - S-910
+Bonjour,
+Demande concernant S-910.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 090 ===
+Objet: Demande intervention - PX-200
+Bonjour,
+Demande concernant PX-200.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 091 ===
+Objet: Demande intervention - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 092 ===
+Objet: Livraison incomplete - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 093 ===
+Objet: Non conformite lot - TH-88
+Bonjour,
+Demande concernant TH-88.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 094 ===
+Objet: Livraison incomplete - PV-77
+Bonjour,
+Demande concernant PV-77.
+Action attendue: Expedier le reliquat.
+Merci.
+
+=== TICKET 095 ===
+Objet: Demande intervention - F-120
+Bonjour,
+Demande concernant F-120.
+Action attendue: Planifier intervention.
+Merci.
+
+=== TICKET 096 ===
+Objet: Non conformite lot - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 097 ===
+Objet: Demande documentation - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Envoyer fiche technique.
+Merci.
+
+=== TICKET 098 ===
+Objet: Demande de devis - V-320
+Bonjour,
+Demande concernant V-320.
+Action attendue: Fournir devis.
+Merci.
+
+=== TICKET 099 ===
+Objet: Non conformite lot - C-12
+Bonjour,
+Demande concernant C-12.
+Action attendue: Ouvrir dossier qualite.
+Merci.
+
+=== TICKET 100 ===
+Objet: Demande RGPD - KM-40
+Bonjour,
+Demande concernant KM-40.
+Action attendue: Fournir donnees personnelles.
+Merci.

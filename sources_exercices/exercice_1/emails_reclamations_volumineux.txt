@@ -1,0 +1,1079 @@
+=== EMAIL 001 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+N. Girard
+
+=== EMAIL 002 ===
+Objet: Reclamation - PX-200 fuite apres 2h
+Bonjour,
+Le produit PX-200 presente fuite apres 2h.
+Urgence: 4/5.
+Action attendue: remplacement express.
+Merci,
+Magasin
+
+=== EMAIL 003 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Maintenance
+
+=== EMAIL 004 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+SAV
+
+=== EMAIL 005 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+N. Girard
+
+=== EMAIL 006 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Magasin
+
+=== EMAIL 007 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+N. Girard
+
+=== EMAIL 008 ===
+Objet: Reclamation - B-770 sans numero de serie
+Bonjour,
+Le produit B-770 presente sans numero de serie.
+Urgence: 2/5.
+Action attendue: fournir etiquettes conformes.
+Merci,
+Logistique
+
+=== EMAIL 009 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+L. Bernard
+
+=== EMAIL 010 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Maintenance
+
+=== EMAIL 011 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+Atelier
+
+=== EMAIL 012 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+L. Bernard
+
+=== EMAIL 013 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+Maintenance
+
+=== EMAIL 014 ===
+Objet: Reclamation - PV-77 bruit anormal
+Bonjour,
+Le produit PV-77 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+Marketing
+
+=== EMAIL 015 ===
+Objet: Reclamation - PV-77 bruit anormal
+Bonjour,
+Le produit PV-77 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+Atelier
+
+=== EMAIL 016 ===
+Objet: Reclamation - CB-22 emballage ecrase
+Bonjour,
+Le produit CB-22 presente emballage ecrase.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Merci,
+Maintenance
+
+=== EMAIL 017 ===
+Objet: Reclamation - CB-22 couleur non conforme
+Bonjour,
+Le produit CB-22 presente couleur non conforme.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Merci,
+Production
+
+=== EMAIL 018 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Controle Qualite
+
+=== EMAIL 019 ===
+Objet: Reclamation - PX-200 fuite apres 2h
+Bonjour,
+Le produit PX-200 presente fuite apres 2h.
+Urgence: 4/5.
+Action attendue: remplacement express.
+Merci,
+Controle Qualite
+
+=== EMAIL 020 ===
+Objet: Reclamation - TH-88 etalonnage incorrect
+Bonjour,
+Le produit TH-88 presente etalonnage incorrect.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Magasin
+
+=== EMAIL 021 ===
+Objet: Reclamation - CB-22 emballage ecrase
+Bonjour,
+Le produit CB-22 presente emballage ecrase.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Merci,
+IT Production
+
+=== EMAIL 022 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+SAV
+
+=== EMAIL 023 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Controle Qualite
+
+=== EMAIL 024 ===
+Objet: Reclamation - V-320 notice manquante
+Bonjour,
+Le produit V-320 presente notice manquante.
+Urgence: 2/5.
+Action attendue: envoi de la documentation.
+Merci,
+N. Girard
+
+=== EMAIL 025 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Logistique
+
+=== EMAIL 026 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+IT Production
+
+=== EMAIL 027 ===
+Objet: Reclamation - V-320 bruit anormal
+Bonjour,
+Le produit V-320 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+Production
+
+=== EMAIL 028 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Controle Qualite
+
+=== EMAIL 029 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+Magasin
+
+=== EMAIL 030 ===
+Objet: Reclamation - CB-22 couleur non conforme
+Bonjour,
+Le produit CB-22 presente couleur non conforme.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Merci,
+Atelier
+
+=== EMAIL 031 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+Logistique
+
+=== EMAIL 032 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Atelier
+
+=== EMAIL 033 ===
+Objet: Reclamation - V-320 fuite a la jonction
+Bonjour,
+Le produit V-320 presente fuite a la jonction.
+Urgence: 4/5.
+Action attendue: remplacement et inspection.
+Merci,
+Equipe IT
+
+=== EMAIL 034 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Production
+
+=== EMAIL 035 ===
+Objet: Reclamation - V-320 bruit anormal
+Bonjour,
+Le produit V-320 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+Production
+
+=== EMAIL 036 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Magasin
+
+=== EMAIL 037 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+L. Bernard
+
+=== EMAIL 038 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Maintenance
+
+=== EMAIL 039 ===
+Objet: Reclamation - V-320 fuite a la jonction
+Bonjour,
+Le produit V-320 presente fuite a la jonction.
+Urgence: 4/5.
+Action attendue: remplacement et inspection.
+Merci,
+N. Girard
+
+=== EMAIL 040 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+Equipe IT
+
+=== EMAIL 041 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+Logistique
+
+=== EMAIL 042 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Achats
+
+=== EMAIL 043 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Equipe IT
+
+=== EMAIL 044 ===
+Objet: Reclamation - V-320 bruit anormal
+Bonjour,
+Le produit V-320 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+SAV
+
+=== EMAIL 045 ===
+Objet: Reclamation - V-320 bruit anormal
+Bonjour,
+Le produit V-320 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+IT Production
+
+=== EMAIL 046 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Marketing
+
+=== EMAIL 047 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Magasin
+
+=== EMAIL 048 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Marketing
+
+=== EMAIL 049 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Production
+
+=== EMAIL 050 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+SAV
+
+=== EMAIL 051 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+Magasin
+
+=== EMAIL 052 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+SAV
+
+=== EMAIL 053 ===
+Objet: Reclamation - CB-22 couleur non conforme
+Bonjour,
+Le produit CB-22 presente couleur non conforme.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Merci,
+Logistique
+
+=== EMAIL 054 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Marketing
+
+=== EMAIL 055 ===
+Objet: Reclamation - PV-77 bruit anormal
+Bonjour,
+Le produit PV-77 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+Atelier
+
+=== EMAIL 056 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+Marketing
+
+=== EMAIL 057 ===
+Objet: Reclamation - V-320 notice manquante
+Bonjour,
+Le produit V-320 presente notice manquante.
+Urgence: 2/5.
+Action attendue: envoi de la documentation.
+Merci,
+Equipe IT
+
+=== EMAIL 058 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+Maintenance
+
+=== EMAIL 059 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+Controle Qualite
+
+=== EMAIL 060 ===
+Objet: Reclamation - V-320 notice manquante
+Bonjour,
+Le produit V-320 presente notice manquante.
+Urgence: 2/5.
+Action attendue: envoi de la documentation.
+Merci,
+Logistique
+
+=== EMAIL 061 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+N. Girard
+
+=== EMAIL 062 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Production
+
+=== EMAIL 063 ===
+Objet: Reclamation - PV-77 bruit anormal
+Bonjour,
+Le produit PV-77 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et piece de rechange.
+Merci,
+IT Production
+
+=== EMAIL 064 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Marketing
+
+=== EMAIL 065 ===
+Objet: Reclamation - ST-500 erreur demarrage
+Bonjour,
+Le produit ST-500 presente erreur demarrage.
+Urgence: 5/5.
+Action attendue: remplacement ou intervention sur site.
+Merci,
+Logistique
+
+=== EMAIL 066 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Achats
+
+=== EMAIL 067 ===
+Objet: Reclamation - TH-88 firmware incompatible
+Bonjour,
+Le produit TH-88 presente firmware incompatible.
+Urgence: 3/5.
+Action attendue: firmware correct et procedure.
+Merci,
+Qualite
+
+=== EMAIL 068 ===
+Objet: Reclamation - TH-88 firmware incompatible
+Bonjour,
+Le produit TH-88 presente firmware incompatible.
+Urgence: 3/5.
+Action attendue: firmware correct et procedure.
+Merci,
+Maintenance
+
+=== EMAIL 069 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+Atelier
+
+=== EMAIL 070 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+Qualite
+
+=== EMAIL 071 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+Production
+
+=== EMAIL 072 ===
+Objet: Reclamation - CB-22 emballage ecrase
+Bonjour,
+Le produit CB-22 presente emballage ecrase.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Merci,
+Production
+
+=== EMAIL 073 ===
+Objet: Reclamation - KM-40 retard de livraison
+Bonjour,
+Le produit KM-40 presente retard de livraison.
+Urgence: 4/5.
+Action attendue: expedition express.
+Merci,
+IT Production
+
+=== EMAIL 074 ===
+Objet: Reclamation - F-120 colmatage rapide
+Bonjour,
+Le produit F-120 presente colmatage rapide.
+Urgence: 3/5.
+Action attendue: analyse cause et remplacement.
+Merci,
+SAV
+
+=== EMAIL 075 ===
+Objet: Reclamation - ST-500 surchauffe
+Bonjour,
+Le produit ST-500 presente surchauffe.
+Urgence: 5/5.
+Action attendue: intervention urgente.
+Merci,
+Achats
+
+=== EMAIL 076 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Controle Qualite
+
+=== EMAIL 077 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+Equipe IT
+
+=== EMAIL 078 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+SAV
+
+=== EMAIL 079 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+SAV
+
+=== EMAIL 080 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Logistique
+
+=== EMAIL 081 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+N. Girard
+
+=== EMAIL 082 ===
+Objet: Reclamation - KM-40 retard de livraison
+Bonjour,
+Le produit KM-40 presente retard de livraison.
+Urgence: 4/5.
+Action attendue: expedition express.
+Merci,
+Logistique
+
+=== EMAIL 083 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+Achats
+
+=== EMAIL 084 ===
+Objet: Reclamation - ST-500 surchauffe
+Bonjour,
+Le produit ST-500 presente surchauffe.
+Urgence: 5/5.
+Action attendue: intervention urgente.
+Merci,
+Qualite
+
+=== EMAIL 085 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+Equipe IT
+
+=== EMAIL 086 ===
+Objet: Reclamation - PX-200 fuite apres 2h
+Bonjour,
+Le produit PX-200 presente fuite apres 2h.
+Urgence: 4/5.
+Action attendue: remplacement express.
+Merci,
+Marketing
+
+=== EMAIL 087 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+N. Girard
+
+=== EMAIL 088 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Atelier
+
+=== EMAIL 089 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Controle Qualite
+
+=== EMAIL 090 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+IT Production
+
+=== EMAIL 091 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+Qualite
+
+=== EMAIL 092 ===
+Objet: Reclamation - CB-22 emballage ecrase
+Bonjour,
+Le produit CB-22 presente emballage ecrase.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Merci,
+SAV
+
+=== EMAIL 093 ===
+Objet: Reclamation - CB-22 couleur non conforme
+Bonjour,
+Le produit CB-22 presente couleur non conforme.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Merci,
+L. Bernard
+
+=== EMAIL 094 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+Magasin
+
+=== EMAIL 095 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Atelier
+
+=== EMAIL 096 ===
+Objet: Reclamation - TH-88 etalonnage incorrect
+Bonjour,
+Le produit TH-88 presente etalonnage incorrect.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Atelier
+
+=== EMAIL 097 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+Equipe IT
+
+=== EMAIL 098 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Qualite
+
+=== EMAIL 099 ===
+Objet: Reclamation - S-910 derive de mesure
+Bonjour,
+Le produit S-910 presente derive de mesure.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Atelier
+
+=== EMAIL 100 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+Maintenance
+
+=== EMAIL 101 ===
+Objet: Reclamation - TH-88 firmware incompatible
+Bonjour,
+Le produit TH-88 presente firmware incompatible.
+Urgence: 3/5.
+Action attendue: firmware correct et procedure.
+Merci,
+IT Production
+
+=== EMAIL 102 ===
+Objet: Reclamation - TH-88 etalonnage incorrect
+Bonjour,
+Le produit TH-88 presente etalonnage incorrect.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Merci,
+Atelier
+
+=== EMAIL 103 ===
+Objet: Reclamation - ST-500 surchauffe
+Bonjour,
+Le produit ST-500 presente surchauffe.
+Urgence: 5/5.
+Action attendue: intervention urgente.
+Merci,
+L. Bernard
+
+=== EMAIL 104 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+IT Production
+
+=== EMAIL 105 ===
+Objet: Reclamation - ST-500 erreur demarrage
+Bonjour,
+Le produit ST-500 presente erreur demarrage.
+Urgence: 5/5.
+Action attendue: remplacement ou intervention sur site.
+Merci,
+L. Bernard
+
+=== EMAIL 106 ===
+Objet: Reclamation - TH-88 mesures instables
+Bonjour,
+Le produit TH-88 presente mesures instables.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Merci,
+IT Production
+
+=== EMAIL 107 ===
+Objet: Reclamation - V-320 fuite a la jonction
+Bonjour,
+Le produit V-320 presente fuite a la jonction.
+Urgence: 4/5.
+Action attendue: remplacement et inspection.
+Merci,
+Maintenance
+
+=== EMAIL 108 ===
+Objet: Reclamation - PX-200 vibrations fortes
+Bonjour,
+Le produit PX-200 presente vibrations fortes.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Merci,
+Maintenance
+
+=== EMAIL 109 ===
+Objet: Reclamation - B-770 sans numero de serie
+Bonjour,
+Le produit B-770 presente sans numero de serie.
+Urgence: 2/5.
+Action attendue: fournir etiquettes conformes.
+Merci,
+N. Girard
+
+=== EMAIL 110 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Magasin
+
+=== EMAIL 111 ===
+Objet: Reclamation - ST-500 erreur demarrage
+Bonjour,
+Le produit ST-500 presente erreur demarrage.
+Urgence: 5/5.
+Action attendue: remplacement ou intervention sur site.
+Merci,
+Equipe IT
+
+=== EMAIL 112 ===
+Objet: Reclamation - PX-200 bruit anormal
+Bonjour,
+Le produit PX-200 presente bruit anormal.
+Urgence: 3/5.
+Action attendue: diagnostic et remplacement.
+Merci,
+Controle Qualite
+
+=== EMAIL 113 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+Controle Qualite
+
+=== EMAIL 114 ===
+Objet: Reclamation - TH-88 firmware incompatible
+Bonjour,
+Le produit TH-88 presente firmware incompatible.
+Urgence: 3/5.
+Action attendue: firmware correct et procedure.
+Merci,
+SAV
+
+=== EMAIL 115 ===
+Objet: Reclamation - SW-21 mise a jour bloquee
+Bonjour,
+Le produit SW-21 presente mise a jour bloquee.
+Urgence: 4/5.
+Action attendue: correctif ou procedure alternative.
+Merci,
+Achats
+
+=== EMAIL 116 ===
+Objet: Reclamation - B-770 autonomie faible
+Bonjour,
+Le produit B-770 presente autonomie faible.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Merci,
+SAV
+
+=== EMAIL 117 ===
+Objet: Reclamation - F-120 debit insuffisant
+Bonjour,
+Le produit F-120 presente debit insuffisant.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Merci,
+Atelier
+
+=== EMAIL 118 ===
+Objet: Reclamation - C-12 mauvaise reference
+Bonjour,
+Le produit C-12 presente mauvaise reference.
+Urgence: 1/5.
+Action attendue: renvoi du bon lot.
+Merci,
+Logistique
+
+=== EMAIL 119 ===
+Objet: Reclamation - F-120 mauvais format
+Bonjour,
+Le produit F-120 presente mauvais format.
+Urgence: 3/5.
+Action attendue: echange standard.
+Merci,
+Atelier
+
+=== EMAIL 120 ===
+Objet: Reclamation - CK-14 kit incomplet
+Bonjour,
+Le produit CK-14 presente kit incomplet.
+Urgence: 2/5.
+Action attendue: envoi des elements manquants.
+Merci,
+Magasin
