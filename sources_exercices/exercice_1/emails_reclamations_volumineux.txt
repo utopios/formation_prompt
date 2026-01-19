@@ -1,1079 +1,2583 @@
 === EMAIL 001 ===
-Objet: Reclamation - S-910 derive de mesure
+Objet: Incident B-770
 Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
+Points:
+- Produit: B-770
+- Probleme: autonomie faible
+- Ref: CMD-8331
+- Urgence: 3/5
+- Attendu: remboursement ou echange
 Merci,
 N. Girard
 
 === EMAIL 002 ===
-Objet: Reclamation - PX-200 fuite apres 2h
-Bonjour,
-Le produit PX-200 presente fuite apres 2h.
-Urgence: 4/5.
-Action attendue: remplacement express.
-Merci,
-Magasin
+{
+  "type": "reclamation",
+  "produit": "TH-88",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "patch correctif",
+  "ref": "CMD-8001",
+  "contact": "Atelier"
+}
 
 === EMAIL 003 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Maintenance
+--- FORMULAIRE RECLAMATION ---
+Date: 14/07/2024
+Produit: KM-40
+Probleme: retard de livraison
+Impact: bloquant
+Urgence: 4/5
+Action attendue: expedition express
+Ref: CMD-8119
+Contact: Production
 
 === EMAIL 004 ===
-Objet: Reclamation - F-120 colmatage rapide
-Bonjour,
-Le produit F-120 presente colmatage rapide.
-Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-SAV
+--- FORMULAIRE RECLAMATION ---
+Date: 18/04/2024
+Produit: KM-40
+Probleme: retard de livraison
+Impact: bloquant
+Urgence: 4/5
+Action attendue: expedition express
+Ref: CMD-8023
+Contact: N. Girard
 
 === EMAIL 005 ===
-Objet: Reclamation - CK-14 kit incomplet
+Objet: Reclamation - KM-40 - retard de livraison
 Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
-Merci,
+Nous signalons retard de livraison sur KM-40.
+Urgence: 4/5.
+Action attendue: expedition express.
+Ref commande: CMD-8211
+Cordialement,
 N. Girard
 
 === EMAIL 006 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
-Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
-Urgence: 4/5.
-Action attendue: correctif ou procedure alternative.
-Merci,
-Magasin
+Objet: RECLAMATION [CMD-8284]
+Hello,
+Product=C-12 // Issue=mauvaise reference
+Priority=P1 // Required action=renvoi du bon lot
+Other notes: screenshots in attachment (not included)
+Contact: L. Bernard
+--
+This message is intended only for internal processing.
 
 === EMAIL 007 ===
-Objet: Reclamation - B-770 autonomie faible
-Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-N. Girard
++----------------------+-----------------------------+
+| Produit             | PX-200                     |
+| Probleme            | bruit anormal              |
+| Urgence             | 3/5                        |
+| Action attendue     | diagnostic et remplacement |
+| Ref commande        | CMD-8100                   |
+| Contact             | Controle Qualite           |
++----------------------+-----------------------------+
 
 === EMAIL 008 ===
-Objet: Reclamation - B-770 sans numero de serie
-Bonjour,
-Le produit B-770 presente sans numero de serie.
-Urgence: 2/5.
-Action attendue: fournir etiquettes conformes.
-Merci,
-Logistique
+NOTE INTERNE
+Ticket: CMD-8117
+Produit impacte: PX-200
+Probleme constate: fuite apres 2h
+Urgence estimee: 4/5
+Action demandee: remplacement express
+Historique: incident similaire la semaine derniere
+Contact: Magasin
 
 === EMAIL 009 ===
-Objet: Reclamation - PX-200 vibrations fortes
+Objet: Reclamation - CB-22 - couleur non conforme
 Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-L. Bernard
+Nous signalons couleur non conforme sur CB-22.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Ref commande: CMD-8267
+Cordialement,
+IT Production
 
 === EMAIL 010 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Maintenance
++----------------------+-----------------------------+
+| Produit             | C-12                       |
+| Probleme            | mauvaise reference         |
+| Urgence             | 1/5                        |
+| Action attendue     | renvoi du bon lot          |
+| Ref commande        | CMD-8280                   |
+| Contact             | N. Girard                  |
++----------------------+-----------------------------+
 
 === EMAIL 011 ===
-Objet: Reclamation - F-120 colmatage rapide
+Objet: Reclamation - F-120 - mauvais format
 Bonjour,
-Le produit F-120 presente colmatage rapide.
+Nous signalons mauvais format sur F-120.
 Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-Atelier
+Action attendue: echange standard.
+Ref commande: CMD-8125
+Cordialement,
+N. Girard
 
 === EMAIL 012 ===
-Objet: Reclamation - C-12 mauvaise reference
-Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
-Merci,
-L. Bernard
+Objet: RECLAMATION [CMD-8070]
+Hello,
+Product=TH-88 // Issue=mesures instables
+Priority=P2 // Required action=procedure de calibration ou echange
+Other notes: screenshots in attachment (not included)
+Contact: Controle Qualite
+--
+This message is intended only for internal processing.
 
 === EMAIL 013 ===
-Objet: Reclamation - B-770 autonomie faible
+Objet: Incident V-320
 Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
+Points:
+- Produit: V-320
+- Probleme: bruit anormal
+- Ref: CMD-8301
+- Urgence: 3/5
+- Attendu: diagnostic et piece de rechange
 Merci,
-Maintenance
+N. Girard
 
 === EMAIL 014 ===
-Objet: Reclamation - PV-77 bruit anormal
+Objet: FW: probleme L-514
 Bonjour,
-Le produit PV-77 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-Marketing
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation L-514
+Ref: CMD-8227
+Priority: P5
+Issue: activation impossible
+Action: nouvelle cle ou reactivation
+From: Qualite
+----- End forwarded message -----
 
 === EMAIL 015 ===
-Objet: Reclamation - PV-77 bruit anormal
+Objet: Incident CK-14
 Bonjour,
-Le produit PV-77 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
+Points:
+- Produit: CK-14
+- Probleme: kit incomplet
+- Ref: CMD-8271
+- Urgence: 2/5
+- Attendu: envoi des elements manquants
 Merci,
-Atelier
+IT Production
 
 === EMAIL 016 ===
-Objet: Reclamation - CB-22 emballage ecrase
-Bonjour,
-Le produit CB-22 presente emballage ecrase.
-Urgence: 2/5.
-Action attendue: remplacement sur prochain lot.
-Merci,
-Maintenance
+NOTE INTERNE
+Ticket: CMD-8234
+Produit impacte: B-770
+Probleme constate: autonomie faible
+Urgence estimee: 3/5
+Action demandee: remboursement ou echange
+Historique: incident similaire la semaine derniere
+Contact: Controle Qualite
 
 === EMAIL 017 ===
-Objet: Reclamation - CB-22 couleur non conforme
-Bonjour,
-Le produit CB-22 presente couleur non conforme.
-Urgence: 1/5.
-Action attendue: ajustement prochaine livraison.
-Merci,
-Production
+NOTE INTERNE
+Ticket: CMD-8388
+Produit impacte: PV-77
+Probleme constate: bruit anormal
+Urgence estimee: 3/5
+Action demandee: diagnostic et piece de rechange
+Historique: incident similaire la semaine derniere
+Contact: N. Girard
 
 === EMAIL 018 ===
-Objet: Reclamation - F-120 debit insuffisant
+Objet: Reclamation - S-910 - derive de mesure
 Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Controle Qualite
+Nous signalons derive de mesure sur S-910.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Ref commande: CMD-8301
+Cordialement,
+Comptabilite
 
 === EMAIL 019 ===
-Objet: Reclamation - PX-200 fuite apres 2h
-Bonjour,
-Le produit PX-200 presente fuite apres 2h.
-Urgence: 4/5.
-Action attendue: remplacement express.
-Merci,
-Controle Qualite
++----------------------+-----------------------------+
+| Produit             | L-514                      |
+| Probleme            | activation impossible      |
+| Urgence             | 5/5                        |
+| Action attendue     | nouvelle cle ou reactivation|
+| Ref commande        | CMD-8314                   |
+| Contact             | IT Production              |
++----------------------+-----------------------------+
 
 === EMAIL 020 ===
-Objet: Reclamation - TH-88 etalonnage incorrect
-Bonjour,
-Le produit TH-88 presente etalonnage incorrect.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Magasin
+Objet: RECLAMATION [CMD-8279]
+Hello,
+Product=V-320 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: Maintenance
+--
+This message is intended only for internal processing.
 
 === EMAIL 021 ===
-Objet: Reclamation - CB-22 emballage ecrase
-Bonjour,
-Le produit CB-22 presente emballage ecrase.
-Urgence: 2/5.
-Action attendue: remplacement sur prochain lot.
-Merci,
-IT Production
+Conversation (extrait)
+[09:12] User: C-12 -> mauvaise reference
+[09:13] Agent: impact?
+[09:14] User: urgence 1/5, besoin renvoi du bon lot
+[09:15] Agent: ref CMD-8083
+[09:16] User: merci, Qualite
 
 === EMAIL 022 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-SAV
+--- FORMULAIRE RECLAMATION ---
+Date: 12/10/2024
+Produit: V-320
+Probleme: notice manquante
+Impact: degrade
+Urgence: 2/5
+Action attendue: envoi de la documentation
+Ref: CMD-8185
+Contact: Qualite
 
 === EMAIL 023 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Controle Qualite
+Objet: RECLAMATION [CMD-8142]
+Hello,
+Product=TH-88 // Issue=firmware incompatible
+Priority=P3 // Required action=firmware correct et procedure
+Other notes: screenshots in attachment (not included)
+Contact: Marketing
+--
+This message is intended only for internal processing.
 
 === EMAIL 024 ===
-Objet: Reclamation - V-320 notice manquante
+Objet: FW: probleme F-120
 Bonjour,
-Le produit V-320 presente notice manquante.
-Urgence: 2/5.
-Action attendue: envoi de la documentation.
-Merci,
-N. Girard
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation F-120
+Ref: CMD-8327
+Priority: P2
+Issue: debit insuffisant
+Action: controle et remplacement
+From: Production
+----- End forwarded message -----
 
 === EMAIL 025 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Logistique
+Objet: RECLAMATION [CMD-8374]
+Hello,
+Product=PX-200 // Issue=fuite apres 2h
+Priority=P4 // Required action=remplacement express
+Other notes: screenshots in attachment (not included)
+Contact: IT Production
+--
+This message is intended only for internal processing.
 
 === EMAIL 026 ===
-Objet: Reclamation - TH-88 mesures instables
+Objet: FW: probleme B-770
 Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-IT Production
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation B-770
+Ref: CMD-8284
+Priority: P2
+Issue: sans numero de serie
+Action: fournir etiquettes conformes
+From: Atelier
+----- End forwarded message -----
 
 === EMAIL 027 ===
-Objet: Reclamation - V-320 bruit anormal
-Bonjour,
-Le produit V-320 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-Production
+{
+  "type": "reclamation",
+  "produit": "ST-500",
+  "probleme": "surchauffe",
+  "urgence": 5,
+  "action_attendue": "intervention urgente",
+  "ref": "CMD-8197",
+  "contact": "Comptabilite"
+}
 
 === EMAIL 028 ===
-Objet: Reclamation - F-120 debit insuffisant
+Objet: Reclamation - ST-500 - surchauffe
 Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Controle Qualite
+Nous signalons surchauffe sur ST-500.
+Urgence: 5/5.
+Action attendue: intervention urgente.
+Ref commande: CMD-8158
+Cordialement,
+Maintenance
 
 === EMAIL 029 ===
-Objet: Reclamation - PX-200 vibrations fortes
-Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-Magasin
+NOTE INTERNE
+Ticket: CMD-8294
+Produit impacte: ST-500
+Probleme constate: surchauffe
+Urgence estimee: 5/5
+Action demandee: intervention urgente
+Historique: incident similaire la semaine derniere
+Contact: Comptabilite
 
 === EMAIL 030 ===
-Objet: Reclamation - CB-22 couleur non conforme
-Bonjour,
-Le produit CB-22 presente couleur non conforme.
-Urgence: 1/5.
-Action attendue: ajustement prochaine livraison.
-Merci,
-Atelier
++----------------------+-----------------------------+
+| Produit             | SW-21                      |
+| Probleme            | mise a jour bloquee        |
+| Urgence             | 4/5                        |
+| Action attendue     | correctif ou procedure alternative|
+| Ref commande        | CMD-8106                   |
+| Contact             | L. Bernard                 |
++----------------------+-----------------------------+
 
 === EMAIL 031 ===
-Objet: Reclamation - TH-88 mesures instables
+Objet: Incident F-120
 Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
+Points:
+- Produit: F-120
+- Probleme: mauvais format
+- Ref: CMD-8074
+- Urgence: 3/5
+- Attendu: echange standard
 Merci,
-Logistique
+Maintenance
 
 === EMAIL 032 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Atelier
+Conversation (extrait)
+[09:12] User: B-770 -> sans numero de serie
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin fournir etiquettes conformes
+[09:15] Agent: ref CMD-8078
+[09:16] User: merci, Controle Qualite
 
 === EMAIL 033 ===
-Objet: Reclamation - V-320 fuite a la jonction
-Bonjour,
-Le produit V-320 presente fuite a la jonction.
-Urgence: 4/5.
-Action attendue: remplacement et inspection.
-Merci,
-Equipe IT
+NOTE INTERNE
+Ticket: CMD-8049
+Produit impacte: ST-500
+Probleme constate: surchauffe
+Urgence estimee: 5/5
+Action demandee: intervention urgente
+Historique: incident similaire la semaine derniere
+Contact: L. Bernard
 
 === EMAIL 034 ===
-Objet: Reclamation - S-910 derive de mesure
+Objet: FW: probleme F-120
 Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Production
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation F-120
+Ref: CMD-8073
+Priority: P3
+Issue: mauvais format
+Action: echange standard
+From: Comptabilite
+----- End forwarded message -----
 
 === EMAIL 035 ===
-Objet: Reclamation - V-320 bruit anormal
-Bonjour,
-Le produit V-320 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-Production
+{
+  "type": "reclamation",
+  "produit": "SW-21",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "correctif ou procedure alternative",
+  "ref": "CMD-8375",
+  "contact": "Maintenance"
+}
 
 === EMAIL 036 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Magasin
+{
+  "type": "reclamation",
+  "produit": "F-120",
+  "probleme": "debit insuffisant",
+  "urgence": 2,
+  "action_attendue": "controle et remplacement",
+  "ref": "CMD-8070",
+  "contact": "Marketing"
+}
 
 === EMAIL 037 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-L. Bernard
+NOTE INTERNE
+Ticket: CMD-8078
+Produit impacte: CK-14
+Probleme constate: kit incomplet
+Urgence estimee: 2/5
+Action demandee: envoi des elements manquants
+Historique: incident similaire la semaine derniere
+Contact: IT Production
 
 === EMAIL 038 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
+Objet: Incident F-120
 Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
-Urgence: 4/5.
-Action attendue: correctif ou procedure alternative.
+Points:
+- Produit: F-120
+- Probleme: colmatage rapide
+- Ref: CMD-8385
+- Urgence: 3/5
+- Attendu: analyse cause et remplacement
 Merci,
-Maintenance
+Production
 
 === EMAIL 039 ===
-Objet: Reclamation - V-320 fuite a la jonction
+Objet: FW: probleme TH-88
 Bonjour,
-Le produit V-320 presente fuite a la jonction.
-Urgence: 4/5.
-Action attendue: remplacement et inspection.
-Merci,
-N. Girard
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation TH-88
+Ref: CMD-8262
+Priority: P4
+Issue: mise a jour bloquee
+Action: patch correctif
+From: N. Girard
+----- End forwarded message -----
 
 === EMAIL 040 ===
-Objet: Reclamation - F-120 colmatage rapide
-Bonjour,
-Le produit F-120 presente colmatage rapide.
-Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-Equipe IT
+{
+  "type": "reclamation",
+  "produit": "F-120",
+  "probleme": "colmatage rapide",
+  "urgence": 3,
+  "action_attendue": "analyse cause et remplacement",
+  "ref": "CMD-8215",
+  "contact": "Marketing"
+}
 
 === EMAIL 041 ===
-Objet: Reclamation - TH-88 mesures instables
-Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-Logistique
+Objet: RECLAMATION [CMD-8346]
+Hello,
+Product=PV-77 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: Controle Qualite
+--
+This message is intended only for internal processing.
 
 === EMAIL 042 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Achats
+{
+  "type": "reclamation",
+  "produit": "F-120",
+  "probleme": "colmatage rapide",
+  "urgence": 3,
+  "action_attendue": "analyse cause et remplacement",
+  "ref": "CMD-8387",
+  "contact": "L. Bernard"
+}
 
 === EMAIL 043 ===
-Objet: Reclamation - S-910 derive de mesure
-Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Equipe IT
+{
+  "type": "reclamation",
+  "produit": "CK-14",
+  "probleme": "kit incomplet",
+  "urgence": 2,
+  "action_attendue": "envoi des elements manquants",
+  "ref": "CMD-8265",
+  "contact": "Magasin"
+}
 
 === EMAIL 044 ===
-Objet: Reclamation - V-320 bruit anormal
-Bonjour,
-Le produit V-320 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-SAV
+{
+  "type": "reclamation",
+  "produit": "V-320",
+  "probleme": "bruit anormal",
+  "urgence": 3,
+  "action_attendue": "diagnostic et piece de rechange",
+  "ref": "CMD-8244",
+  "contact": "Atelier"
+}
 
 === EMAIL 045 ===
-Objet: Reclamation - V-320 bruit anormal
-Bonjour,
-Le produit V-320 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-IT Production
+Conversation (extrait)
+[09:12] User: F-120 -> debit insuffisant
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin controle et remplacement
+[09:15] Agent: ref CMD-8077
+[09:16] User: merci, N. Girard
 
 === EMAIL 046 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Marketing
+NOTE INTERNE
+Ticket: CMD-8233
+Produit impacte: CK-14
+Probleme constate: kit incomplet
+Urgence estimee: 2/5
+Action demandee: envoi des elements manquants
+Historique: incident similaire la semaine derniere
+Contact: Atelier
 
 === EMAIL 047 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Magasin
+{
+  "type": "reclamation",
+  "produit": "C-12",
+  "probleme": "mauvaise reference",
+  "urgence": 1,
+  "action_attendue": "renvoi du bon lot",
+  "ref": "CMD-8214",
+  "contact": "Production"
+}
 
 === EMAIL 048 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
-Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
-Urgence: 4/5.
-Action attendue: correctif ou procedure alternative.
-Merci,
-Marketing
++----------------------+-----------------------------+
+| Produit             | V-320                      |
+| Probleme            | notice manquante           |
+| Urgence             | 2/5                        |
+| Action attendue     | envoi de la documentation  |
+| Ref commande        | CMD-8399                   |
+| Contact             | N. Girard                  |
++----------------------+-----------------------------+
 
 === EMAIL 049 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Production
+--- FORMULAIRE RECLAMATION ---
+Date: 20/06/2024
+Produit: C-12
+Probleme: mauvaise reference
+Impact: degrade
+Urgence: 1/5
+Action attendue: renvoi du bon lot
+Ref: CMD-8132
+Contact: SAV
 
 === EMAIL 050 ===
-Objet: Reclamation - S-910 derive de mesure
+Objet: Incident F-120
 Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
+Points:
+- Produit: F-120
+- Probleme: colmatage rapide
+- Ref: CMD-8076
+- Urgence: 3/5
+- Attendu: analyse cause et remplacement
 Merci,
-SAV
+Magasin
 
 === EMAIL 051 ===
-Objet: Reclamation - B-770 autonomie faible
-Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-Magasin
+Objet: RECLAMATION [CMD-8358]
+Hello,
+Product=S-910 // Issue=derive de mesure
+Priority=P3 // Required action=recalibrage ou remplacement
+Other notes: screenshots in attachment (not included)
+Contact: SAV
+--
+This message is intended only for internal processing.
 
 === EMAIL 052 ===
-Objet: Reclamation - F-120 colmatage rapide
+Objet: FW: probleme S-910
 Bonjour,
-Le produit F-120 presente colmatage rapide.
-Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-SAV
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation S-910
+Ref: CMD-8053
+Priority: P3
+Issue: derive de mesure
+Action: recalibrage ou remplacement
+From: N. Girard
+----- End forwarded message -----
 
 === EMAIL 053 ===
-Objet: Reclamation - CB-22 couleur non conforme
+Objet: Reclamation - F-120 - debit insuffisant
 Bonjour,
-Le produit CB-22 presente couleur non conforme.
-Urgence: 1/5.
-Action attendue: ajustement prochaine livraison.
-Merci,
-Logistique
+Nous signalons debit insuffisant sur F-120.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Ref commande: CMD-8315
+Cordialement,
+IT Production
 
 === EMAIL 054 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Marketing
+--- FORMULAIRE RECLAMATION ---
+Date: 17/12/2024
+Produit: PX-200
+Probleme: fuite apres 2h
+Impact: bloquant
+Urgence: 4/5
+Action attendue: remplacement express
+Ref: CMD-8300
+Contact: Comptabilite
 
 === EMAIL 055 ===
-Objet: Reclamation - PV-77 bruit anormal
-Bonjour,
-Le produit PV-77 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
-Merci,
-Atelier
+Conversation (extrait)
+[09:12] User: B-770 -> sans numero de serie
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin fournir etiquettes conformes
+[09:15] Agent: ref CMD-8173
+[09:16] User: merci, Production
 
 === EMAIL 056 ===
-Objet: Reclamation - F-120 colmatage rapide
-Bonjour,
-Le produit F-120 presente colmatage rapide.
-Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-Marketing
+Conversation (extrait)
+[09:12] User: F-120 -> colmatage rapide
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin analyse cause et remplacement
+[09:15] Agent: ref CMD-8135
+[09:16] User: merci, Marketing
 
 === EMAIL 057 ===
-Objet: Reclamation - V-320 notice manquante
-Bonjour,
-Le produit V-320 presente notice manquante.
-Urgence: 2/5.
-Action attendue: envoi de la documentation.
-Merci,
-Equipe IT
+NOTE INTERNE
+Ticket: CMD-8028
+Produit impacte: F-120
+Probleme constate: mauvais format
+Urgence estimee: 3/5
+Action demandee: echange standard
+Historique: incident similaire la semaine derniere
+Contact: Marketing
 
 === EMAIL 058 ===
-Objet: Reclamation - PX-200 vibrations fortes
-Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-Maintenance
+Conversation (extrait)
+[09:12] User: B-770 -> autonomie faible
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin remboursement ou echange
+[09:15] Agent: ref CMD-8222
+[09:16] User: merci, Production
 
 === EMAIL 059 ===
-Objet: Reclamation - PX-200 vibrations fortes
-Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-Controle Qualite
+{
+  "type": "reclamation",
+  "produit": "B-770",
+  "probleme": "autonomie faible",
+  "urgence": 3,
+  "action_attendue": "remboursement ou echange",
+  "ref": "CMD-8342",
+  "contact": "Qualite"
+}
 
 === EMAIL 060 ===
-Objet: Reclamation - V-320 notice manquante
+Objet: Incident F-120
 Bonjour,
-Le produit V-320 presente notice manquante.
-Urgence: 2/5.
-Action attendue: envoi de la documentation.
+Points:
+- Produit: F-120
+- Probleme: mauvais format
+- Ref: CMD-8142
+- Urgence: 3/5
+- Attendu: echange standard
 Merci,
-Logistique
+Comptabilite
 
 === EMAIL 061 ===
-Objet: Reclamation - F-120 debit insuffisant
+Objet: Reclamation - S-910 - derive de mesure
 Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-N. Girard
+Nous signalons derive de mesure sur S-910.
+Urgence: 3/5.
+Action attendue: recalibrage ou remplacement.
+Ref commande: CMD-8327
+Cordialement,
+Comptabilite
 
 === EMAIL 062 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Production
+Objet: RECLAMATION [CMD-8387]
+Hello,
+Product=V-320 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: L. Bernard
+--
+This message is intended only for internal processing.
 
 === EMAIL 063 ===
-Objet: Reclamation - PV-77 bruit anormal
+Objet: Incident CK-14
 Bonjour,
-Le produit PV-77 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et piece de rechange.
+Points:
+- Produit: CK-14
+- Probleme: kit incomplet
+- Ref: CMD-8364
+- Urgence: 2/5
+- Attendu: envoi des elements manquants
 Merci,
-IT Production
+Equipe IT
 
 === EMAIL 064 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Marketing
+--- FORMULAIRE RECLAMATION ---
+Date: 03/12/2024
+Produit: B-770
+Probleme: autonomie faible
+Impact: degrade
+Urgence: 3/5
+Action attendue: remboursement ou echange
+Ref: CMD-8357
+Contact: SAV
 
 === EMAIL 065 ===
-Objet: Reclamation - ST-500 erreur demarrage
-Bonjour,
-Le produit ST-500 presente erreur demarrage.
-Urgence: 5/5.
-Action attendue: remplacement ou intervention sur site.
-Merci,
-Logistique
+NOTE INTERNE
+Ticket: CMD-8180
+Produit impacte: KM-40
+Probleme constate: retard de livraison
+Urgence estimee: 4/5
+Action demandee: expedition express
+Historique: incident similaire la semaine derniere
+Contact: Logistique
 
 === EMAIL 066 ===
-Objet: Reclamation - S-910 derive de mesure
-Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Achats
+Conversation (extrait)
+[09:12] User: PX-200 -> vibrations fortes
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin verification technique sur site
+[09:15] Agent: ref CMD-8400
+[09:16] User: merci, N. Girard
 
 === EMAIL 067 ===
-Objet: Reclamation - TH-88 firmware incompatible
-Bonjour,
-Le produit TH-88 presente firmware incompatible.
-Urgence: 3/5.
-Action attendue: firmware correct et procedure.
-Merci,
-Qualite
+Objet: RECLAMATION [CMD-8052]
+Hello,
+Product=PX-200 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et remplacement
+Other notes: screenshots in attachment (not included)
+Contact: Controle Qualite
+--
+This message is intended only for internal processing.
 
 === EMAIL 068 ===
-Objet: Reclamation - TH-88 firmware incompatible
-Bonjour,
-Le produit TH-88 presente firmware incompatible.
-Urgence: 3/5.
-Action attendue: firmware correct et procedure.
-Merci,
-Maintenance
+{
+  "type": "reclamation",
+  "produit": "CB-22",
+  "probleme": "emballage ecrase",
+  "urgence": 2,
+  "action_attendue": "remplacement sur prochain lot",
+  "ref": "CMD-8279",
+  "contact": "Achats"
+}
 
 === EMAIL 069 ===
-Objet: Reclamation - CK-14 kit incomplet
-Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
-Merci,
-Atelier
+{
+  "type": "reclamation",
+  "produit": "PX-200",
+  "probleme": "bruit anormal",
+  "urgence": 3,
+  "action_attendue": "diagnostic et remplacement",
+  "ref": "CMD-8059",
+  "contact": "Qualite"
+}
 
 === EMAIL 070 ===
-Objet: Reclamation - B-770 autonomie faible
-Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-Qualite
+Objet: RECLAMATION [CMD-8389]
+Hello,
+Product=PV-77 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: IT Production
+--
+This message is intended only for internal processing.
 
 === EMAIL 071 ===
-Objet: Reclamation - CK-14 kit incomplet
-Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
-Merci,
-Production
+Objet: RECLAMATION [CMD-8067]
+Hello,
+Product=PX-200 // Issue=fuite apres 2h
+Priority=P4 // Required action=remplacement express
+Other notes: screenshots in attachment (not included)
+Contact: Equipe IT
+--
+This message is intended only for internal processing.
 
 === EMAIL 072 ===
-Objet: Reclamation - CB-22 emballage ecrase
-Bonjour,
-Le produit CB-22 presente emballage ecrase.
-Urgence: 2/5.
-Action attendue: remplacement sur prochain lot.
-Merci,
-Production
+--- FORMULAIRE RECLAMATION ---
+Date: 25/06/2024
+Produit: PV-77
+Probleme: bruit anormal
+Impact: degrade
+Urgence: 3/5
+Action attendue: diagnostic et piece de rechange
+Ref: CMD-8158
+Contact: Achats
 
 === EMAIL 073 ===
-Objet: Reclamation - KM-40 retard de livraison
+Objet: Incident F-120
 Bonjour,
-Le produit KM-40 presente retard de livraison.
-Urgence: 4/5.
-Action attendue: expedition express.
-Merci,
-IT Production
-
-=== EMAIL 074 ===
-Objet: Reclamation - F-120 colmatage rapide
-Bonjour,
-Le produit F-120 presente colmatage rapide.
-Urgence: 3/5.
-Action attendue: analyse cause et remplacement.
-Merci,
-SAV
-
-=== EMAIL 075 ===
-Objet: Reclamation - ST-500 surchauffe
-Bonjour,
-Le produit ST-500 presente surchauffe.
-Urgence: 5/5.
-Action attendue: intervention urgente.
-Merci,
-Achats
-
-=== EMAIL 076 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Controle Qualite
-
-=== EMAIL 077 ===
-Objet: Reclamation - PX-200 vibrations fortes
-Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-Equipe IT
-
-=== EMAIL 078 ===
-Objet: Reclamation - TH-88 mesures instables
-Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-SAV
-
-=== EMAIL 079 ===
-Objet: Reclamation - S-910 derive de mesure
-Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-SAV
-
-=== EMAIL 080 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
-Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
-Urgence: 4/5.
-Action attendue: correctif ou procedure alternative.
-Merci,
-Logistique
-
-=== EMAIL 081 ===
-Objet: Reclamation - C-12 mauvaise reference
-Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
-Merci,
-N. Girard
-
-=== EMAIL 082 ===
-Objet: Reclamation - KM-40 retard de livraison
-Bonjour,
-Le produit KM-40 presente retard de livraison.
-Urgence: 4/5.
-Action attendue: expedition express.
-Merci,
-Logistique
-
-=== EMAIL 083 ===
-Objet: Reclamation - C-12 mauvaise reference
-Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
-Merci,
-Achats
-
-=== EMAIL 084 ===
-Objet: Reclamation - ST-500 surchauffe
-Bonjour,
-Le produit ST-500 presente surchauffe.
-Urgence: 5/5.
-Action attendue: intervention urgente.
+Points:
+- Produit: F-120
+- Probleme: debit insuffisant
+- Ref: CMD-8064
+- Urgence: 2/5
+- Attendu: controle et remplacement
 Merci,
 Qualite
 
-=== EMAIL 085 ===
-Objet: Reclamation - B-770 autonomie faible
-Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-Equipe IT
+=== EMAIL 074 ===
+{
+  "type": "reclamation",
+  "produit": "PX-200",
+  "probleme": "fuite apres 2h",
+  "urgence": 4,
+  "action_attendue": "remplacement express",
+  "ref": "CMD-8320",
+  "contact": "Magasin"
+}
 
-=== EMAIL 086 ===
-Objet: Reclamation - PX-200 fuite apres 2h
+=== EMAIL 075 ===
+Objet: Reclamation - V-320 - fuite a la jonction
 Bonjour,
-Le produit PX-200 presente fuite apres 2h.
+Nous signalons fuite a la jonction sur V-320.
 Urgence: 4/5.
-Action attendue: remplacement express.
+Action attendue: remplacement et inspection.
+Ref commande: CMD-8131
+Cordialement,
+Marketing
+
+=== EMAIL 076 ===
+Conversation (extrait)
+[09:12] User: PX-200 -> fuite apres 2h
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin remplacement express
+[09:15] Agent: ref CMD-8004
+[09:16] User: merci, Marketing
+
+=== EMAIL 077 ===
+Objet: Reclamation - V-320 - fuite a la jonction
+Bonjour,
+Nous signalons fuite a la jonction sur V-320.
+Urgence: 4/5.
+Action attendue: remplacement et inspection.
+Ref commande: CMD-8223
+Cordialement,
+Marketing
+
+=== EMAIL 078 ===
+{
+  "type": "reclamation",
+  "produit": "TH-88",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "patch correctif",
+  "ref": "CMD-8375",
+  "contact": "Equipe IT"
+}
+
+=== EMAIL 079 ===
+{
+  "type": "reclamation",
+  "produit": "B-770",
+  "probleme": "autonomie faible",
+  "urgence": 3,
+  "action_attendue": "remboursement ou echange",
+  "ref": "CMD-8308",
+  "contact": "IT Production"
+}
+
+=== EMAIL 080 ===
+Objet: FW: probleme S-910
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation S-910
+Ref: CMD-8070
+Priority: P3
+Issue: derive de mesure
+Action: recalibrage ou remplacement
+From: SAV
+----- End forwarded message -----
+
+=== EMAIL 081 ===
+Conversation (extrait)
+[09:12] User: C-12 -> mauvaise reference
+[09:13] Agent: impact?
+[09:14] User: urgence 1/5, besoin renvoi du bon lot
+[09:15] Agent: ref CMD-8121
+[09:16] User: merci, Equipe IT
+
+=== EMAIL 082 ===
+Objet: Incident PX-200
+Bonjour,
+Points:
+- Produit: PX-200
+- Probleme: fuite apres 2h
+- Ref: CMD-8256
+- Urgence: 4/5
+- Attendu: remplacement express
 Merci,
 Marketing
 
-=== EMAIL 087 ===
-Objet: Reclamation - CK-14 kit incomplet
+=== EMAIL 083 ===
++----------------------+-----------------------------+
+| Produit             | ST-500                     |
+| Probleme            | erreur demarrage           |
+| Urgence             | 5/5                        |
+| Action attendue     | remplacement ou intervention sur site|
+| Ref commande        | CMD-8104                   |
+| Contact             | SAV                        |
++----------------------+-----------------------------+
+
+=== EMAIL 084 ===
+NOTE INTERNE
+Ticket: CMD-8056
+Produit impacte: C-12
+Probleme constate: mauvaise reference
+Urgence estimee: 1/5
+Action demandee: renvoi du bon lot
+Historique: incident similaire la semaine derniere
+Contact: Controle Qualite
+
+=== EMAIL 085 ===
+Objet: FW: probleme CK-14
 Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
-Merci,
-N. Girard
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation CK-14
+Ref: CMD-8144
+Priority: P2
+Issue: kit incomplet
+Action: envoi des elements manquants
+From: Comptabilite
+----- End forwarded message -----
+
+=== EMAIL 086 ===
+Conversation (extrait)
+[09:12] User: TH-88 -> mesures instables
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin procedure de calibration ou echange
+[09:15] Agent: ref CMD-8143
+[09:16] User: merci, Marketing
+
+=== EMAIL 087 ===
+Objet: RECLAMATION [CMD-8215]
+Hello,
+Product=F-120 // Issue=colmatage rapide
+Priority=P3 // Required action=analyse cause et remplacement
+Other notes: screenshots in attachment (not included)
+Contact: L. Bernard
+--
+This message is intended only for internal processing.
 
 === EMAIL 088 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
-Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
-Urgence: 4/5.
-Action attendue: correctif ou procedure alternative.
-Merci,
-Atelier
++----------------------+-----------------------------+
+| Produit             | B-770                      |
+| Probleme            | autonomie faible           |
+| Urgence             | 3/5                        |
+| Action attendue     | remboursement ou echange   |
+| Ref commande        | CMD-8193                   |
+| Contact             | SAV                        |
++----------------------+-----------------------------+
 
 === EMAIL 089 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
-Merci,
-Controle Qualite
+--- FORMULAIRE RECLAMATION ---
+Date: 13/06/2024
+Produit: F-120
+Probleme: mauvais format
+Impact: degrade
+Urgence: 3/5
+Action attendue: echange standard
+Ref: CMD-8264
+Contact: L. Bernard
 
 === EMAIL 090 ===
-Objet: Reclamation - S-910 derive de mesure
+Objet: Reclamation - ST-500 - erreur demarrage
 Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-IT Production
+Nous signalons erreur demarrage sur ST-500.
+Urgence: 5/5.
+Action attendue: remplacement ou intervention sur site.
+Ref commande: CMD-8201
+Cordialement,
+Qualite
 
 === EMAIL 091 ===
-Objet: Reclamation - TH-88 mesures instables
+Objet: FW: probleme PX-200
 Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-Qualite
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation PX-200
+Ref: CMD-8154
+Priority: P3
+Issue: vibrations fortes
+Action: verification technique sur site
+From: Comptabilite
+----- End forwarded message -----
 
 === EMAIL 092 ===
-Objet: Reclamation - CB-22 emballage ecrase
+Objet: FW: probleme PX-200
 Bonjour,
-Le produit CB-22 presente emballage ecrase.
-Urgence: 2/5.
-Action attendue: remplacement sur prochain lot.
-Merci,
-SAV
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation PX-200
+Ref: CMD-8181
+Priority: P4
+Issue: fuite apres 2h
+Action: remplacement express
+From: Maintenance
+----- End forwarded message -----
 
 === EMAIL 093 ===
-Objet: Reclamation - CB-22 couleur non conforme
+Objet: Reclamation - F-120 - debit insuffisant
 Bonjour,
-Le produit CB-22 presente couleur non conforme.
-Urgence: 1/5.
-Action attendue: ajustement prochaine livraison.
-Merci,
-L. Bernard
-
-=== EMAIL 094 ===
-Objet: Reclamation - CK-14 kit incomplet
-Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
-Merci,
-Magasin
-
-=== EMAIL 095 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
+Nous signalons debit insuffisant sur F-120.
 Urgence: 2/5.
 Action attendue: controle et remplacement.
-Merci,
-Atelier
-
-=== EMAIL 096 ===
-Objet: Reclamation - TH-88 etalonnage incorrect
-Bonjour,
-Le produit TH-88 presente etalonnage incorrect.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Atelier
-
-=== EMAIL 097 ===
-Objet: Reclamation - TH-88 mesures instables
-Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-Equipe IT
-
-=== EMAIL 098 ===
-Objet: Reclamation - S-910 derive de mesure
-Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
+Ref commande: CMD-8324
+Cordialement,
 Qualite
 
-=== EMAIL 099 ===
-Objet: Reclamation - S-910 derive de mesure
+=== EMAIL 094 ===
+Objet: Reclamation - TH-88 - firmware incompatible
 Bonjour,
-Le produit S-910 presente derive de mesure.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
-Merci,
-Atelier
-
-=== EMAIL 100 ===
-Objet: Reclamation - C-12 mauvaise reference
-Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
-Merci,
-Maintenance
-
-=== EMAIL 101 ===
-Objet: Reclamation - TH-88 firmware incompatible
-Bonjour,
-Le produit TH-88 presente firmware incompatible.
+Nous signalons firmware incompatible sur TH-88.
 Urgence: 3/5.
 Action attendue: firmware correct et procedure.
+Ref commande: CMD-8072
+Cordialement,
+N. Girard
+
+=== EMAIL 095 ===
+Objet: Incident TH-88
+Bonjour,
+Points:
+- Produit: TH-88
+- Probleme: firmware incompatible
+- Ref: CMD-8079
+- Urgence: 3/5
+- Attendu: firmware correct et procedure
 Merci,
-IT Production
+Maintenance
+
+=== EMAIL 096 ===
+Objet: FW: probleme L-514
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation L-514
+Ref: CMD-8317
+Priority: P5
+Issue: activation impossible
+Action: nouvelle cle ou reactivation
+From: Comptabilite
+----- End forwarded message -----
+
+=== EMAIL 097 ===
++----------------------+-----------------------------+
+| Produit             | TH-88                      |
+| Probleme            | mesures instables          |
+| Urgence             | 2/5                        |
+| Action attendue     | procedure de calibration ou echange|
+| Ref commande        | CMD-8027                   |
+| Contact             | Atelier                    |
++----------------------+-----------------------------+
+
+=== EMAIL 098 ===
+Objet: FW: probleme L-514
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation L-514
+Ref: CMD-8285
+Priority: P5
+Issue: activation impossible
+Action: nouvelle cle ou reactivation
+From: Marketing
+----- End forwarded message -----
+
+=== EMAIL 099 ===
+{
+  "type": "reclamation",
+  "produit": "SW-21",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "correctif ou procedure alternative",
+  "ref": "CMD-8033",
+  "contact": "N. Girard"
+}
+
+=== EMAIL 100 ===
+Objet: FW: probleme F-120
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation F-120
+Ref: CMD-8188
+Priority: P3
+Issue: mauvais format
+Action: echange standard
+From: Marketing
+----- End forwarded message -----
+
+=== EMAIL 101 ===
+NOTE INTERNE
+Ticket: CMD-8368
+Produit impacte: V-320
+Probleme constate: notice manquante
+Urgence estimee: 2/5
+Action demandee: envoi de la documentation
+Historique: incident similaire la semaine derniere
+Contact: Production
 
 === EMAIL 102 ===
-Objet: Reclamation - TH-88 etalonnage incorrect
+{
+  "type": "reclamation",
+  "produit": "ST-500",
+  "probleme": "erreur demarrage",
+  "urgence": 5,
+  "action_attendue": "remplacement ou intervention sur site",
+  "ref": "CMD-8086",
+  "contact": "Maintenance"
+}
+
+=== EMAIL 103 ===
++----------------------+-----------------------------+
+| Produit             | B-770                      |
+| Probleme            | autonomie faible           |
+| Urgence             | 3/5                        |
+| Action attendue     | remboursement ou echange   |
+| Ref commande        | CMD-8317                   |
+| Contact             | Maintenance                |
++----------------------+-----------------------------+
+
+=== EMAIL 104 ===
+Conversation (extrait)
+[09:12] User: V-320 -> fuite a la jonction
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin remplacement et inspection
+[09:15] Agent: ref CMD-8111
+[09:16] User: merci, Atelier
+
+=== EMAIL 105 ===
+Objet: FW: probleme V-320
 Bonjour,
-Le produit TH-88 presente etalonnage incorrect.
-Urgence: 3/5.
-Action attendue: recalibrage ou remplacement.
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation V-320
+Ref: CMD-8328
+Priority: P2
+Issue: notice manquante
+Action: envoi de la documentation
+From: Controle Qualite
+----- End forwarded message -----
+
+=== EMAIL 106 ===
+NOTE INTERNE
+Ticket: CMD-8189
+Produit impacte: B-770
+Probleme constate: sans numero de serie
+Urgence estimee: 2/5
+Action demandee: fournir etiquettes conformes
+Historique: incident similaire la semaine derniere
+Contact: Achats
+
+=== EMAIL 107 ===
+Objet: FW: probleme PX-200
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation PX-200
+Ref: CMD-8091
+Priority: P3
+Issue: vibrations fortes
+Action: verification technique sur site
+From: Marketing
+----- End forwarded message -----
+
+=== EMAIL 108 ===
+Objet: Reclamation - TH-88 - mesures instables
+Bonjour,
+Nous signalons mesures instables sur TH-88.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Ref commande: CMD-8099
+Cordialement,
+Marketing
+
+=== EMAIL 109 ===
+Objet: FW: probleme V-320
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation V-320
+Ref: CMD-8335
+Priority: P2
+Issue: notice manquante
+Action: envoi de la documentation
+From: Qualite
+----- End forwarded message -----
+
+=== EMAIL 110 ===
++----------------------+-----------------------------+
+| Produit             | B-770                      |
+| Probleme            | sans numero de serie       |
+| Urgence             | 2/5                        |
+| Action attendue     | fournir etiquettes conformes|
+| Ref commande        | CMD-8276                   |
+| Contact             | Magasin                    |
++----------------------+-----------------------------+
+
+=== EMAIL 111 ===
+Objet: Incident ST-500
+Bonjour,
+Points:
+- Produit: ST-500
+- Probleme: erreur demarrage
+- Ref: CMD-8212
+- Urgence: 5/5
+- Attendu: remplacement ou intervention sur site
 Merci,
 Atelier
 
-=== EMAIL 103 ===
-Objet: Reclamation - ST-500 surchauffe
-Bonjour,
-Le produit ST-500 presente surchauffe.
-Urgence: 5/5.
-Action attendue: intervention urgente.
-Merci,
-L. Bernard
+=== EMAIL 112 ===
+NOTE INTERNE
+Ticket: CMD-8060
+Produit impacte: C-12
+Probleme constate: mauvaise reference
+Urgence estimee: 1/5
+Action demandee: renvoi du bon lot
+Historique: incident similaire la semaine derniere
+Contact: Marketing
 
-=== EMAIL 104 ===
-Objet: Reclamation - C-12 mauvaise reference
+=== EMAIL 113 ===
+Objet: Incident L-514
 Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
-Merci,
-IT Production
-
-=== EMAIL 105 ===
-Objet: Reclamation - ST-500 erreur demarrage
-Bonjour,
-Le produit ST-500 presente erreur demarrage.
-Urgence: 5/5.
-Action attendue: remplacement ou intervention sur site.
-Merci,
-L. Bernard
-
-=== EMAIL 106 ===
-Objet: Reclamation - TH-88 mesures instables
-Bonjour,
-Le produit TH-88 presente mesures instables.
-Urgence: 2/5.
-Action attendue: procedure de calibration ou echange.
-Merci,
-IT Production
-
-=== EMAIL 107 ===
-Objet: Reclamation - V-320 fuite a la jonction
-Bonjour,
-Le produit V-320 presente fuite a la jonction.
-Urgence: 4/5.
-Action attendue: remplacement et inspection.
-Merci,
-Maintenance
-
-=== EMAIL 108 ===
-Objet: Reclamation - PX-200 vibrations fortes
-Bonjour,
-Le produit PX-200 presente vibrations fortes.
-Urgence: 3/5.
-Action attendue: verification technique sur site.
-Merci,
-Maintenance
-
-=== EMAIL 109 ===
-Objet: Reclamation - B-770 sans numero de serie
-Bonjour,
-Le produit B-770 presente sans numero de serie.
-Urgence: 2/5.
-Action attendue: fournir etiquettes conformes.
-Merci,
-N. Girard
-
-=== EMAIL 110 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Magasin
-
-=== EMAIL 111 ===
-Objet: Reclamation - ST-500 erreur demarrage
-Bonjour,
-Le produit ST-500 presente erreur demarrage.
-Urgence: 5/5.
-Action attendue: remplacement ou intervention sur site.
+Points:
+- Produit: L-514
+- Probleme: activation impossible
+- Ref: CMD-8165
+- Urgence: 5/5
+- Attendu: nouvelle cle ou reactivation
 Merci,
 Equipe IT
 
-=== EMAIL 112 ===
-Objet: Reclamation - PX-200 bruit anormal
-Bonjour,
-Le produit PX-200 presente bruit anormal.
-Urgence: 3/5.
-Action attendue: diagnostic et remplacement.
-Merci,
-Controle Qualite
-
-=== EMAIL 113 ===
-Objet: Reclamation - B-770 autonomie faible
-Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-Controle Qualite
-
 === EMAIL 114 ===
-Objet: Reclamation - TH-88 firmware incompatible
+{
+  "type": "reclamation",
+  "produit": "TH-88",
+  "probleme": "firmware incompatible",
+  "urgence": 3,
+  "action_attendue": "firmware correct et procedure",
+  "ref": "CMD-8062",
+  "contact": "Equipe IT"
+}
+
+=== EMAIL 115 ===
+{
+  "type": "reclamation",
+  "produit": "TH-88",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "patch correctif",
+  "ref": "CMD-8059",
+  "contact": "Comptabilite"
+}
+
+=== EMAIL 116 ===
+Objet: Reclamation - TH-88 - mesures instables
 Bonjour,
-Le produit TH-88 presente firmware incompatible.
-Urgence: 3/5.
-Action attendue: firmware correct et procedure.
+Nous signalons mesures instables sur TH-88.
+Urgence: 2/5.
+Action attendue: procedure de calibration ou echange.
+Ref commande: CMD-8010
+Cordialement,
+Production
+
+=== EMAIL 117 ===
+Conversation (extrait)
+[09:12] User: F-120 -> debit insuffisant
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin controle et remplacement
+[09:15] Agent: ref CMD-8374
+[09:16] User: merci, N. Girard
+
+=== EMAIL 118 ===
+Conversation (extrait)
+[09:12] User: SW-21 -> mise a jour bloquee
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin correctif ou procedure alternative
+[09:15] Agent: ref CMD-8392
+[09:16] User: merci, Magasin
+
+=== EMAIL 119 ===
+Objet: Incident V-320
+Bonjour,
+Points:
+- Produit: V-320
+- Probleme: notice manquante
+- Ref: CMD-8003
+- Urgence: 2/5
+- Attendu: envoi de la documentation
 Merci,
 SAV
 
-=== EMAIL 115 ===
-Objet: Reclamation - SW-21 mise a jour bloquee
+=== EMAIL 120 ===
++----------------------+-----------------------------+
+| Produit             | ST-500                     |
+| Probleme            | surchauffe                 |
+| Urgence             | 5/5                        |
+| Action attendue     | intervention urgente       |
+| Ref commande        | CMD-8037                   |
+| Contact             | Comptabilite               |
++----------------------+-----------------------------+
+
+=== EMAIL 121 ===
+Objet: FW: probleme C-12
 Bonjour,
-Le produit SW-21 presente mise a jour bloquee.
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation C-12
+Ref: CMD-8174
+Priority: P1
+Issue: mauvaise reference
+Action: renvoi du bon lot
+From: L. Bernard
+----- End forwarded message -----
+
+=== EMAIL 122 ===
+{
+  "type": "reclamation",
+  "produit": "B-770",
+  "probleme": "autonomie faible",
+  "urgence": 3,
+  "action_attendue": "remboursement ou echange",
+  "ref": "CMD-8266",
+  "contact": "Magasin"
+}
+
+=== EMAIL 123 ===
+{
+  "type": "reclamation",
+  "produit": "SW-21",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "correctif ou procedure alternative",
+  "ref": "CMD-8334",
+  "contact": "Marketing"
+}
+
+=== EMAIL 124 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 03/03/2024
+Produit: B-770
+Probleme: autonomie faible
+Impact: degrade
+Urgence: 3/5
+Action attendue: remboursement ou echange
+Ref: CMD-8100
+Contact: Qualite
+
+=== EMAIL 125 ===
+Objet: Reclamation - CB-22 - couleur non conforme
+Bonjour,
+Nous signalons couleur non conforme sur CB-22.
+Urgence: 1/5.
+Action attendue: ajustement prochaine livraison.
+Ref commande: CMD-8096
+Cordialement,
+Magasin
+
+=== EMAIL 126 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 14/03/2024
+Produit: CK-14
+Probleme: kit incomplet
+Impact: degrade
+Urgence: 2/5
+Action attendue: envoi des elements manquants
+Ref: CMD-8159
+Contact: Atelier
+
+=== EMAIL 127 ===
+{
+  "type": "reclamation",
+  "produit": "PV-77",
+  "probleme": "bruit anormal",
+  "urgence": 3,
+  "action_attendue": "diagnostic et piece de rechange",
+  "ref": "CMD-8110",
+  "contact": "Comptabilite"
+}
+
+=== EMAIL 128 ===
+NOTE INTERNE
+Ticket: CMD-8263
+Produit impacte: TH-88
+Probleme constate: mise a jour bloquee
+Urgence estimee: 4/5
+Action demandee: patch correctif
+Historique: incident similaire la semaine derniere
+Contact: Magasin
+
+=== EMAIL 129 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 24/05/2024
+Produit: TH-88
+Probleme: mise a jour bloquee
+Impact: bloquant
+Urgence: 4/5
+Action attendue: patch correctif
+Ref: CMD-8249
+Contact: Logistique
+
+=== EMAIL 130 ===
+Objet: FW: probleme L-514
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation L-514
+Ref: CMD-8097
+Priority: P5
+Issue: activation impossible
+Action: nouvelle cle ou reactivation
+From: Controle Qualite
+----- End forwarded message -----
+
+=== EMAIL 131 ===
+Objet: Reclamation - F-120 - mauvais format
+Bonjour,
+Nous signalons mauvais format sur F-120.
+Urgence: 3/5.
+Action attendue: echange standard.
+Ref commande: CMD-8327
+Cordialement,
+Production
+
+=== EMAIL 132 ===
+Objet: FW: probleme CB-22
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation CB-22
+Ref: CMD-8366
+Priority: P2
+Issue: emballage ecrase
+Action: remplacement sur prochain lot
+From: L. Bernard
+----- End forwarded message -----
+
+=== EMAIL 133 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 21/02/2024
+Produit: S-910
+Probleme: derive de mesure
+Impact: degrade
+Urgence: 3/5
+Action attendue: recalibrage ou remplacement
+Ref: CMD-8074
+Contact: Qualite
+
+=== EMAIL 134 ===
+NOTE INTERNE
+Ticket: CMD-8254
+Produit impacte: CB-22
+Probleme constate: emballage ecrase
+Urgence estimee: 2/5
+Action demandee: remplacement sur prochain lot
+Historique: incident similaire la semaine derniere
+Contact: Controle Qualite
+
+=== EMAIL 135 ===
+Conversation (extrait)
+[09:12] User: ST-500 -> erreur demarrage
+[09:13] Agent: impact?
+[09:14] User: urgence 5/5, besoin remplacement ou intervention sur site
+[09:15] Agent: ref CMD-8065
+[09:16] User: merci, Atelier
+
+=== EMAIL 136 ===
+Conversation (extrait)
+[09:12] User: V-320 -> fuite a la jonction
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin remplacement et inspection
+[09:15] Agent: ref CMD-8191
+[09:16] User: merci, SAV
+
+=== EMAIL 137 ===
+Objet: RECLAMATION [CMD-8306]
+Hello,
+Product=PX-200 // Issue=vibrations fortes
+Priority=P3 // Required action=verification technique sur site
+Other notes: screenshots in attachment (not included)
+Contact: Marketing
+--
+This message is intended only for internal processing.
+
+=== EMAIL 138 ===
+Conversation (extrait)
+[09:12] User: B-770 -> sans numero de serie
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin fournir etiquettes conformes
+[09:15] Agent: ref CMD-8183
+[09:16] User: merci, N. Girard
+
+=== EMAIL 139 ===
+Conversation (extrait)
+[09:12] User: F-120 -> colmatage rapide
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin analyse cause et remplacement
+[09:15] Agent: ref CMD-8226
+[09:16] User: merci, Achats
+
+=== EMAIL 140 ===
+Objet: FW: probleme B-770
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation B-770
+Ref: CMD-8119
+Priority: P3
+Issue: autonomie faible
+Action: remboursement ou echange
+From: Marketing
+----- End forwarded message -----
+
+=== EMAIL 141 ===
++----------------------+-----------------------------+
+| Produit             | CB-22                      |
+| Probleme            | couleur non conforme       |
+| Urgence             | 1/5                        |
+| Action attendue     | ajustement prochaine livraison|
+| Ref commande        | CMD-8127                   |
+| Contact             | Controle Qualite           |
++----------------------+-----------------------------+
+
+=== EMAIL 142 ===
+Objet: Reclamation - SW-21 - mise a jour bloquee
+Bonjour,
+Nous signalons mise a jour bloquee sur SW-21.
 Urgence: 4/5.
 Action attendue: correctif ou procedure alternative.
+Ref commande: CMD-8144
+Cordialement,
+SAV
+
+=== EMAIL 143 ===
+Objet: Reclamation - F-120 - debit insuffisant
+Bonjour,
+Nous signalons debit insuffisant sur F-120.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Ref commande: CMD-8132
+Cordialement,
+Comptabilite
+
+=== EMAIL 144 ===
+NOTE INTERNE
+Ticket: CMD-8154
+Produit impacte: S-910
+Probleme constate: derive de mesure
+Urgence estimee: 3/5
+Action demandee: recalibrage ou remplacement
+Historique: incident similaire la semaine derniere
+Contact: Maintenance
+
+=== EMAIL 145 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 17/05/2024
+Produit: TH-88
+Probleme: firmware incompatible
+Impact: degrade
+Urgence: 3/5
+Action attendue: firmware correct et procedure
+Ref: CMD-8157
+Contact: L. Bernard
+
+=== EMAIL 146 ===
+{
+  "type": "reclamation",
+  "produit": "V-320",
+  "probleme": "fuite a la jonction",
+  "urgence": 4,
+  "action_attendue": "remplacement et inspection",
+  "ref": "CMD-8324",
+  "contact": "Equipe IT"
+}
+
+=== EMAIL 147 ===
+Objet: Incident V-320
+Bonjour,
+Points:
+- Produit: V-320
+- Probleme: bruit anormal
+- Ref: CMD-8057
+- Urgence: 3/5
+- Attendu: diagnostic et piece de rechange
 Merci,
 Achats
 
-=== EMAIL 116 ===
-Objet: Reclamation - B-770 autonomie faible
+=== EMAIL 148 ===
+Objet: Incident ST-500
 Bonjour,
-Le produit B-770 presente autonomie faible.
-Urgence: 3/5.
-Action attendue: remboursement ou echange.
-Merci,
-SAV
-
-=== EMAIL 117 ===
-Objet: Reclamation - F-120 debit insuffisant
-Bonjour,
-Le produit F-120 presente debit insuffisant.
-Urgence: 2/5.
-Action attendue: controle et remplacement.
+Points:
+- Produit: ST-500
+- Probleme: surchauffe
+- Ref: CMD-8081
+- Urgence: 5/5
+- Attendu: intervention urgente
 Merci,
 Atelier
 
-=== EMAIL 118 ===
-Objet: Reclamation - C-12 mauvaise reference
+=== EMAIL 149 ===
+Objet: FW: probleme V-320
 Bonjour,
-Le produit C-12 presente mauvaise reference.
-Urgence: 1/5.
-Action attendue: renvoi du bon lot.
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation V-320
+Ref: CMD-8046
+Priority: P3
+Issue: bruit anormal
+Action: diagnostic et piece de rechange
+From: Logistique
+----- End forwarded message -----
+
+=== EMAIL 150 ===
+Objet: RECLAMATION [CMD-8171]
+Hello,
+Product=CB-22 // Issue=emballage ecrase
+Priority=P2 // Required action=remplacement sur prochain lot
+Other notes: screenshots in attachment (not included)
+Contact: Marketing
+--
+This message is intended only for internal processing.
+
+=== EMAIL 151 ===
+Conversation (extrait)
+[09:12] User: B-770 -> sans numero de serie
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin fournir etiquettes conformes
+[09:15] Agent: ref CMD-8059
+[09:16] User: merci, Production
+
+=== EMAIL 152 ===
+{
+  "type": "reclamation",
+  "produit": "CB-22",
+  "probleme": "emballage ecrase",
+  "urgence": 2,
+  "action_attendue": "remplacement sur prochain lot",
+  "ref": "CMD-8297",
+  "contact": "Atelier"
+}
+
+=== EMAIL 153 ===
++----------------------+-----------------------------+
+| Produit             | TH-88                      |
+| Probleme            | mise a jour bloquee        |
+| Urgence             | 4/5                        |
+| Action attendue     | patch correctif            |
+| Ref commande        | CMD-8233                   |
+| Contact             | IT Production              |
++----------------------+-----------------------------+
+
+=== EMAIL 154 ===
+Objet: RECLAMATION [CMD-8005]
+Hello,
+Product=V-320 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: Marketing
+--
+This message is intended only for internal processing.
+
+=== EMAIL 155 ===
+Objet: FW: probleme KM-40
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation KM-40
+Ref: CMD-8213
+Priority: P4
+Issue: retard de livraison
+Action: expedition express
+From: N. Girard
+----- End forwarded message -----
+
+=== EMAIL 156 ===
+{
+  "type": "reclamation",
+  "produit": "SW-21",
+  "probleme": "mise a jour bloquee",
+  "urgence": 4,
+  "action_attendue": "correctif ou procedure alternative",
+  "ref": "CMD-8201",
+  "contact": "L. Bernard"
+}
+
+=== EMAIL 157 ===
+NOTE INTERNE
+Ticket: CMD-8193
+Produit impacte: C-12
+Probleme constate: mauvaise reference
+Urgence estimee: 1/5
+Action demandee: renvoi du bon lot
+Historique: incident similaire la semaine derniere
+Contact: Controle Qualite
+
+=== EMAIL 158 ===
+Objet: Incident C-12
+Bonjour,
+Points:
+- Produit: C-12
+- Probleme: mauvaise reference
+- Ref: CMD-8226
+- Urgence: 1/5
+- Attendu: renvoi du bon lot
+Merci,
+Marketing
+
+=== EMAIL 159 ===
+Objet: RECLAMATION [CMD-8023]
+Hello,
+Product=ST-500 // Issue=surchauffe
+Priority=P5 // Required action=intervention urgente
+Other notes: screenshots in attachment (not included)
+Contact: Maintenance
+--
+This message is intended only for internal processing.
+
+=== EMAIL 160 ===
+Objet: Reclamation - F-120 - debit insuffisant
+Bonjour,
+Nous signalons debit insuffisant sur F-120.
+Urgence: 2/5.
+Action attendue: controle et remplacement.
+Ref commande: CMD-8268
+Cordialement,
+Maintenance
+
+=== EMAIL 161 ===
+Objet: Reclamation - PX-200 - vibrations fortes
+Bonjour,
+Nous signalons vibrations fortes sur PX-200.
+Urgence: 3/5.
+Action attendue: verification technique sur site.
+Ref commande: CMD-8381
+Cordialement,
+Achats
+
+=== EMAIL 162 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 01/10/2024
+Produit: TH-88
+Probleme: mesures instables
+Impact: degrade
+Urgence: 2/5
+Action attendue: procedure de calibration ou echange
+Ref: CMD-8118
+Contact: Comptabilite
+
+=== EMAIL 163 ===
+Objet: Incident F-120
+Bonjour,
+Points:
+- Produit: F-120
+- Probleme: debit insuffisant
+- Ref: CMD-8241
+- Urgence: 2/5
+- Attendu: controle et remplacement
+Merci,
+IT Production
+
+=== EMAIL 164 ===
+Objet: Incident PX-200
+Bonjour,
+Points:
+- Produit: PX-200
+- Probleme: vibrations fortes
+- Ref: CMD-8180
+- Urgence: 3/5
+- Attendu: verification technique sur site
+Merci,
+Controle Qualite
+
+=== EMAIL 165 ===
+NOTE INTERNE
+Ticket: CMD-8070
+Produit impacte: CK-14
+Probleme constate: kit incomplet
+Urgence estimee: 2/5
+Action demandee: envoi des elements manquants
+Historique: incident similaire la semaine derniere
+Contact: Marketing
+
+=== EMAIL 166 ===
+Conversation (extrait)
+[09:12] User: F-120 -> colmatage rapide
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin analyse cause et remplacement
+[09:15] Agent: ref CMD-8207
+[09:16] User: merci, SAV
+
+=== EMAIL 167 ===
+Objet: Incident F-120
+Bonjour,
+Points:
+- Produit: F-120
+- Probleme: mauvais format
+- Ref: CMD-8279
+- Urgence: 3/5
+- Attendu: echange standard
 Merci,
 Logistique
 
-=== EMAIL 119 ===
-Objet: Reclamation - F-120 mauvais format
-Bonjour,
-Le produit F-120 presente mauvais format.
-Urgence: 3/5.
-Action attendue: echange standard.
-Merci,
-Atelier
+=== EMAIL 168 ===
+Objet: RECLAMATION [CMD-8378]
+Hello,
+Product=PX-200 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et remplacement
+Other notes: screenshots in attachment (not included)
+Contact: Logistique
+--
+This message is intended only for internal processing.
 
-=== EMAIL 120 ===
-Objet: Reclamation - CK-14 kit incomplet
+=== EMAIL 169 ===
+Objet: Incident F-120
 Bonjour,
-Le produit CK-14 presente kit incomplet.
-Urgence: 2/5.
-Action attendue: envoi des elements manquants.
+Points:
+- Produit: F-120
+- Probleme: mauvais format
+- Ref: CMD-8297
+- Urgence: 3/5
+- Attendu: echange standard
+Merci,
+IT Production
+
+=== EMAIL 170 ===
+Objet: RECLAMATION [CMD-8296]
+Hello,
+Product=CB-22 // Issue=emballage ecrase
+Priority=P2 // Required action=remplacement sur prochain lot
+Other notes: screenshots in attachment (not included)
+Contact: Qualite
+--
+This message is intended only for internal processing.
+
+=== EMAIL 171 ===
+Objet: RECLAMATION [CMD-8284]
+Hello,
+Product=F-120 // Issue=colmatage rapide
+Priority=P3 // Required action=analyse cause et remplacement
+Other notes: screenshots in attachment (not included)
+Contact: Controle Qualite
+--
+This message is intended only for internal processing.
+
+=== EMAIL 172 ===
+NOTE INTERNE
+Ticket: CMD-8136
+Produit impacte: F-120
+Probleme constate: colmatage rapide
+Urgence estimee: 3/5
+Action demandee: analyse cause et remplacement
+Historique: incident similaire la semaine derniere
+Contact: Logistique
+
+=== EMAIL 173 ===
+Objet: RECLAMATION [CMD-8242]
+Hello,
+Product=F-120 // Issue=mauvais format
+Priority=P3 // Required action=echange standard
+Other notes: screenshots in attachment (not included)
+Contact: Logistique
+--
+This message is intended only for internal processing.
+
+=== EMAIL 174 ===
+Objet: FW: probleme SW-21
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation SW-21
+Ref: CMD-8207
+Priority: P4
+Issue: mise a jour bloquee
+Action: correctif ou procedure alternative
+From: L. Bernard
+----- End forwarded message -----
+
+=== EMAIL 175 ===
+Objet: Incident PX-200
+Bonjour,
+Points:
+- Produit: PX-200
+- Probleme: vibrations fortes
+- Ref: CMD-8385
+- Urgence: 3/5
+- Attendu: verification technique sur site
 Merci,
 Magasin
+
+=== EMAIL 176 ===
+NOTE INTERNE
+Ticket: CMD-8196
+Produit impacte: TH-88
+Probleme constate: mise a jour bloquee
+Urgence estimee: 4/5
+Action demandee: patch correctif
+Historique: incident similaire la semaine derniere
+Contact: Production
+
+=== EMAIL 177 ===
+Objet: RECLAMATION [CMD-8018]
+Hello,
+Product=PX-200 // Issue=fuite apres 2h
+Priority=P4 // Required action=remplacement express
+Other notes: screenshots in attachment (not included)
+Contact: SAV
+--
+This message is intended only for internal processing.
+
+=== EMAIL 178 ===
+{
+  "type": "reclamation",
+  "produit": "B-770",
+  "probleme": "autonomie faible",
+  "urgence": 3,
+  "action_attendue": "remboursement ou echange",
+  "ref": "CMD-8032",
+  "contact": "N. Girard"
+}
+
+=== EMAIL 179 ===
+Conversation (extrait)
+[09:12] User: V-320 -> notice manquante
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin envoi de la documentation
+[09:15] Agent: ref CMD-8091
+[09:16] User: merci, L. Bernard
+
+=== EMAIL 180 ===
+Objet: RECLAMATION [CMD-8103]
+Hello,
+Product=PV-77 // Issue=bruit anormal
+Priority=P3 // Required action=diagnostic et piece de rechange
+Other notes: screenshots in attachment (not included)
+Contact: Atelier
+--
+This message is intended only for internal processing.
+
+=== EMAIL 181 ===
+Conversation (extrait)
+[09:12] User: V-320 -> fuite a la jonction
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin remplacement et inspection
+[09:15] Agent: ref CMD-8242
+[09:16] User: merci, IT Production
+
+=== EMAIL 182 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 14/10/2024
+Produit: C-12
+Probleme: mauvaise reference
+Impact: degrade
+Urgence: 1/5
+Action attendue: renvoi du bon lot
+Ref: CMD-8269
+Contact: Qualite
+
+=== EMAIL 183 ===
+{
+  "type": "reclamation",
+  "produit": "V-320",
+  "probleme": "fuite a la jonction",
+  "urgence": 4,
+  "action_attendue": "remplacement et inspection",
+  "ref": "CMD-8311",
+  "contact": "Logistique"
+}
+
+=== EMAIL 184 ===
+NOTE INTERNE
+Ticket: CMD-8067
+Produit impacte: B-770
+Probleme constate: sans numero de serie
+Urgence estimee: 2/5
+Action demandee: fournir etiquettes conformes
+Historique: incident similaire la semaine derniere
+Contact: Qualite
+
+=== EMAIL 185 ===
++----------------------+-----------------------------+
+| Produit             | TH-88                      |
+| Probleme            | mise a jour bloquee        |
+| Urgence             | 4/5                        |
+| Action attendue     | patch correctif            |
+| Ref commande        | CMD-8158                   |
+| Contact             | Logistique                 |
++----------------------+-----------------------------+
+
+=== EMAIL 186 ===
+{
+  "type": "reclamation",
+  "produit": "ST-500",
+  "probleme": "erreur demarrage",
+  "urgence": 5,
+  "action_attendue": "remplacement ou intervention sur site",
+  "ref": "CMD-8350",
+  "contact": "Controle Qualite"
+}
+
+=== EMAIL 187 ===
+{
+  "type": "reclamation",
+  "produit": "CB-22",
+  "probleme": "couleur non conforme",
+  "urgence": 1,
+  "action_attendue": "ajustement prochaine livraison",
+  "ref": "CMD-8039",
+  "contact": "Production"
+}
+
+=== EMAIL 188 ===
+Objet: FW: probleme PX-200
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation PX-200
+Ref: CMD-8179
+Priority: P3
+Issue: bruit anormal
+Action: diagnostic et remplacement
+From: Achats
+----- End forwarded message -----
+
+=== EMAIL 189 ===
+{
+  "type": "reclamation",
+  "produit": "L-514",
+  "probleme": "activation impossible",
+  "urgence": 5,
+  "action_attendue": "nouvelle cle ou reactivation",
+  "ref": "CMD-8068",
+  "contact": "Equipe IT"
+}
+
+=== EMAIL 190 ===
++----------------------+-----------------------------+
+| Produit             | L-514                      |
+| Probleme            | activation impossible      |
+| Urgence             | 5/5                        |
+| Action attendue     | nouvelle cle ou reactivation|
+| Ref commande        | CMD-8033                   |
+| Contact             | Production                 |
++----------------------+-----------------------------+
+
+=== EMAIL 191 ===
++----------------------+-----------------------------+
+| Produit             | S-910                      |
+| Probleme            | derive de mesure           |
+| Urgence             | 3/5                        |
+| Action attendue     | recalibrage ou remplacement|
+| Ref commande        | CMD-8311                   |
+| Contact             | Logistique                 |
++----------------------+-----------------------------+
+
+=== EMAIL 192 ===
+Objet: FW: probleme B-770
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation B-770
+Ref: CMD-8037
+Priority: P3
+Issue: autonomie faible
+Action: remboursement ou echange
+From: Equipe IT
+----- End forwarded message -----
+
+=== EMAIL 193 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 01/11/2024
+Produit: ST-500
+Probleme: surchauffe
+Impact: bloquant
+Urgence: 5/5
+Action attendue: intervention urgente
+Ref: CMD-8026
+Contact: N. Girard
+
+=== EMAIL 194 ===
+Objet: Reclamation - V-320 - notice manquante
+Bonjour,
+Nous signalons notice manquante sur V-320.
+Urgence: 2/5.
+Action attendue: envoi de la documentation.
+Ref commande: CMD-8062
+Cordialement,
+L. Bernard
+
+=== EMAIL 195 ===
++----------------------+-----------------------------+
+| Produit             | B-770                      |
+| Probleme            | autonomie faible           |
+| Urgence             | 3/5                        |
+| Action attendue     | remboursement ou echange   |
+| Ref commande        | CMD-8056                   |
+| Contact             | SAV                        |
++----------------------+-----------------------------+
+
+=== EMAIL 196 ===
+Objet: FW: probleme KM-40
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation KM-40
+Ref: CMD-8227
+Priority: P4
+Issue: retard de livraison
+Action: expedition express
+From: Comptabilite
+----- End forwarded message -----
+
+=== EMAIL 197 ===
+Objet: Incident CB-22
+Bonjour,
+Points:
+- Produit: CB-22
+- Probleme: emballage ecrase
+- Ref: CMD-8026
+- Urgence: 2/5
+- Attendu: remplacement sur prochain lot
+Merci,
+Maintenance
+
+=== EMAIL 198 ===
+{
+  "type": "reclamation",
+  "produit": "F-120",
+  "probleme": "colmatage rapide",
+  "urgence": 3,
+  "action_attendue": "analyse cause et remplacement",
+  "ref": "CMD-8250",
+  "contact": "Atelier"
+}
+
+=== EMAIL 199 ===
+{
+  "type": "reclamation",
+  "produit": "V-320",
+  "probleme": "notice manquante",
+  "urgence": 2,
+  "action_attendue": "envoi de la documentation",
+  "ref": "CMD-8109",
+  "contact": "L. Bernard"
+}
+
+=== EMAIL 200 ===
++----------------------+-----------------------------+
+| Produit             | V-320                      |
+| Probleme            | bruit anormal              |
+| Urgence             | 3/5                        |
+| Action attendue     | diagnostic et piece de rechange|
+| Ref commande        | CMD-8003                   |
+| Contact             | Controle Qualite           |
++----------------------+-----------------------------+
+
+=== EMAIL 201 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 21/06/2024
+Produit: PX-200
+Probleme: fuite apres 2h
+Impact: bloquant
+Urgence: 4/5
+Action attendue: remplacement express
+Ref: CMD-8332
+Contact: Logistique
+
+=== EMAIL 202 ===
+{
+  "type": "reclamation",
+  "produit": "TH-88",
+  "probleme": "firmware incompatible",
+  "urgence": 3,
+  "action_attendue": "firmware correct et procedure",
+  "ref": "CMD-8310",
+  "contact": "Comptabilite"
+}
+
+=== EMAIL 203 ===
+Conversation (extrait)
+[09:12] User: V-320 -> bruit anormal
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin diagnostic et piece de rechange
+[09:15] Agent: ref CMD-8225
+[09:16] User: merci, Atelier
+
+=== EMAIL 204 ===
+Objet: FW: probleme V-320
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation V-320
+Ref: CMD-8132
+Priority: P3
+Issue: bruit anormal
+Action: diagnostic et piece de rechange
+From: N. Girard
+----- End forwarded message -----
+
+=== EMAIL 205 ===
+Conversation (extrait)
+[09:12] User: C-12 -> mauvaise reference
+[09:13] Agent: impact?
+[09:14] User: urgence 1/5, besoin renvoi du bon lot
+[09:15] Agent: ref CMD-8204
+[09:16] User: merci, Equipe IT
+
+=== EMAIL 206 ===
+Objet: Reclamation - CB-22 - emballage ecrase
+Bonjour,
+Nous signalons emballage ecrase sur CB-22.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Ref commande: CMD-8265
+Cordialement,
+Maintenance
+
+=== EMAIL 207 ===
+Objet: Incident TH-88
+Bonjour,
+Points:
+- Produit: TH-88
+- Probleme: mesures instables
+- Ref: CMD-8278
+- Urgence: 2/5
+- Attendu: procedure de calibration ou echange
+Merci,
+SAV
+
+=== EMAIL 208 ===
+{
+  "type": "reclamation",
+  "produit": "KM-40",
+  "probleme": "retard de livraison",
+  "urgence": 4,
+  "action_attendue": "expedition express",
+  "ref": "CMD-8354",
+  "contact": "Marketing"
+}
+
+=== EMAIL 209 ===
+NOTE INTERNE
+Ticket: CMD-8295
+Produit impacte: TH-88
+Probleme constate: firmware incompatible
+Urgence estimee: 3/5
+Action demandee: firmware correct et procedure
+Historique: incident similaire la semaine derniere
+Contact: Production
+
+=== EMAIL 210 ===
+NOTE INTERNE
+Ticket: CMD-8377
+Produit impacte: TH-88
+Probleme constate: mise a jour bloquee
+Urgence estimee: 4/5
+Action demandee: patch correctif
+Historique: incident similaire la semaine derniere
+Contact: Atelier
+
+=== EMAIL 211 ===
+Objet: Reclamation - PX-200 - fuite apres 2h
+Bonjour,
+Nous signalons fuite apres 2h sur PX-200.
+Urgence: 4/5.
+Action attendue: remplacement express.
+Ref commande: CMD-8254
+Cordialement,
+Magasin
+
+=== EMAIL 212 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 14/03/2024
+Produit: ST-500
+Probleme: erreur demarrage
+Impact: bloquant
+Urgence: 5/5
+Action attendue: remplacement ou intervention sur site
+Ref: CMD-8278
+Contact: Atelier
+
+=== EMAIL 213 ===
+Conversation (extrait)
+[09:12] User: TH-88 -> mesures instables
+[09:13] Agent: impact?
+[09:14] User: urgence 2/5, besoin procedure de calibration ou echange
+[09:15] Agent: ref CMD-8093
+[09:16] User: merci, Qualite
+
+=== EMAIL 214 ===
+Conversation (extrait)
+[09:12] User: L-514 -> activation impossible
+[09:13] Agent: impact?
+[09:14] User: urgence 5/5, besoin nouvelle cle ou reactivation
+[09:15] Agent: ref CMD-8345
+[09:16] User: merci, Controle Qualite
+
+=== EMAIL 215 ===
+Objet: FW: probleme KM-40
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation KM-40
+Ref: CMD-8037
+Priority: P4
+Issue: retard de livraison
+Action: expedition express
+From: Qualite
+----- End forwarded message -----
+
+=== EMAIL 216 ===
+{
+  "type": "reclamation",
+  "produit": "B-770",
+  "probleme": "autonomie faible",
+  "urgence": 3,
+  "action_attendue": "remboursement ou echange",
+  "ref": "CMD-8070",
+  "contact": "Maintenance"
+}
+
+=== EMAIL 217 ===
+Objet: Incident ST-500
+Bonjour,
+Points:
+- Produit: ST-500
+- Probleme: erreur demarrage
+- Ref: CMD-8333
+- Urgence: 5/5
+- Attendu: remplacement ou intervention sur site
+Merci,
+N. Girard
+
+=== EMAIL 218 ===
+Objet: Incident L-514
+Bonjour,
+Points:
+- Produit: L-514
+- Probleme: activation impossible
+- Ref: CMD-8223
+- Urgence: 5/5
+- Attendu: nouvelle cle ou reactivation
+Merci,
+Comptabilite
+
+=== EMAIL 219 ===
+Objet: Reclamation - L-514 - activation impossible
+Bonjour,
+Nous signalons activation impossible sur L-514.
+Urgence: 5/5.
+Action attendue: nouvelle cle ou reactivation.
+Ref commande: CMD-8040
+Cordialement,
+Marketing
+
+=== EMAIL 220 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 28/04/2024
+Produit: F-120
+Probleme: colmatage rapide
+Impact: degrade
+Urgence: 3/5
+Action attendue: analyse cause et remplacement
+Ref: CMD-8239
+Contact: N. Girard
+
+=== EMAIL 221 ===
+Conversation (extrait)
+[09:12] User: PX-200 -> vibrations fortes
+[09:13] Agent: impact?
+[09:14] User: urgence 3/5, besoin verification technique sur site
+[09:15] Agent: ref CMD-8216
+[09:16] User: merci, IT Production
+
+=== EMAIL 222 ===
+Objet: Incident SW-21
+Bonjour,
+Points:
+- Produit: SW-21
+- Probleme: mise a jour bloquee
+- Ref: CMD-8025
+- Urgence: 4/5
+- Attendu: correctif ou procedure alternative
+Merci,
+L. Bernard
+
+=== EMAIL 223 ===
+Objet: Reclamation - B-770 - autonomie faible
+Bonjour,
+Nous signalons autonomie faible sur B-770.
+Urgence: 3/5.
+Action attendue: remboursement ou echange.
+Ref commande: CMD-8245
+Cordialement,
+L. Bernard
+
+=== EMAIL 224 ===
+Objet: FW: probleme CB-22
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation CB-22
+Ref: CMD-8291
+Priority: P1
+Issue: couleur non conforme
+Action: ajustement prochaine livraison
+From: N. Girard
+----- End forwarded message -----
+
+=== EMAIL 225 ===
+NOTE INTERNE
+Ticket: CMD-8249
+Produit impacte: PX-200
+Probleme constate: fuite apres 2h
+Urgence estimee: 4/5
+Action demandee: remplacement express
+Historique: incident similaire la semaine derniere
+Contact: Maintenance
+
+=== EMAIL 226 ===
+Objet: FW: probleme ST-500
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation ST-500
+Ref: CMD-8310
+Priority: P5
+Issue: erreur demarrage
+Action: remplacement ou intervention sur site
+From: Atelier
+----- End forwarded message -----
+
+=== EMAIL 227 ===
++----------------------+-----------------------------+
+| Produit             | ST-500                     |
+| Probleme            | erreur demarrage           |
+| Urgence             | 5/5                        |
+| Action attendue     | remplacement ou intervention sur site|
+| Ref commande        | CMD-8044                   |
+| Contact             | N. Girard                  |
++----------------------+-----------------------------+
+
+=== EMAIL 228 ===
++----------------------+-----------------------------+
+| Produit             | L-514                      |
+| Probleme            | activation impossible      |
+| Urgence             | 5/5                        |
+| Action attendue     | nouvelle cle ou reactivation|
+| Ref commande        | CMD-8130                   |
+| Contact             | L. Bernard                 |
++----------------------+-----------------------------+
+
+=== EMAIL 229 ===
+Objet: Reclamation - CB-22 - emballage ecrase
+Bonjour,
+Nous signalons emballage ecrase sur CB-22.
+Urgence: 2/5.
+Action attendue: remplacement sur prochain lot.
+Ref commande: CMD-8214
+Cordialement,
+SAV
+
+=== EMAIL 230 ===
+Objet: Reclamation - KM-40 - retard de livraison
+Bonjour,
+Nous signalons retard de livraison sur KM-40.
+Urgence: 4/5.
+Action attendue: expedition express.
+Ref commande: CMD-8206
+Cordialement,
+N. Girard
+
+=== EMAIL 231 ===
+Objet: RECLAMATION [CMD-8287]
+Hello,
+Product=V-320 // Issue=fuite a la jonction
+Priority=P4 // Required action=remplacement et inspection
+Other notes: screenshots in attachment (not included)
+Contact: Production
+--
+This message is intended only for internal processing.
+
+=== EMAIL 232 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 18/07/2024
+Produit: C-12
+Probleme: mauvaise reference
+Impact: degrade
+Urgence: 1/5
+Action attendue: renvoi du bon lot
+Ref: CMD-8091
+Contact: SAV
+
+=== EMAIL 233 ===
+--- FORMULAIRE RECLAMATION ---
+Date: 20/04/2024
+Produit: TH-88
+Probleme: mesures instables
+Impact: degrade
+Urgence: 2/5
+Action attendue: procedure de calibration ou echange
+Ref: CMD-8270
+Contact: Qualite
+
+=== EMAIL 234 ===
++----------------------+-----------------------------+
+| Produit             | F-120                      |
+| Probleme            | colmatage rapide           |
+| Urgence             | 3/5                        |
+| Action attendue     | analyse cause et remplacement|
+| Ref commande        | CMD-8220                   |
+| Contact             | Production                 |
++----------------------+-----------------------------+
+
+=== EMAIL 235 ===
+Objet: FW: probleme KM-40
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation KM-40
+Ref: CMD-8191
+Priority: P4
+Issue: retard de livraison
+Action: expedition express
+From: Production
+----- End forwarded message -----
+
+=== EMAIL 236 ===
+Conversation (extrait)
+[09:12] User: SW-21 -> mise a jour bloquee
+[09:13] Agent: impact?
+[09:14] User: urgence 4/5, besoin correctif ou procedure alternative
+[09:15] Agent: ref CMD-8384
+[09:16] User: merci, Atelier
+
+=== EMAIL 237 ===
+Conversation (extrait)
+[09:12] User: C-12 -> mauvaise reference
+[09:13] Agent: impact?
+[09:14] User: urgence 1/5, besoin renvoi du bon lot
+[09:15] Agent: ref CMD-8305
+[09:16] User: merci, Controle Qualite
+
+=== EMAIL 238 ===
++----------------------+-----------------------------+
+| Produit             | PX-200                     |
+| Probleme            | fuite apres 2h             |
+| Urgence             | 4/5                        |
+| Action attendue     | remplacement express       |
+| Ref commande        | CMD-8017                   |
+| Contact             | Magasin                    |
++----------------------+-----------------------------+
+
+=== EMAIL 239 ===
+Objet: Incident F-120
+Bonjour,
+Points:
+- Produit: F-120
+- Probleme: debit insuffisant
+- Ref: CMD-8083
+- Urgence: 2/5
+- Attendu: controle et remplacement
+Merci,
+SAV
+
+=== EMAIL 240 ===
+Objet: FW: probleme CB-22
+Bonjour,
+Merci de traiter ci-dessous.
+
+----- Forwarded message -----
+Subject: Reclamation CB-22
+Ref: CMD-8166
+Priority: P1
+Issue: couleur non conforme
+Action: ajustement prochaine livraison
+From: Achats
+----- End forwarded message -----
