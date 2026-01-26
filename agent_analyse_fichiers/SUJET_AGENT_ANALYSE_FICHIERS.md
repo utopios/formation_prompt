@@ -123,6 +123,28 @@ Creez un prompt pour que l'agent :
 3. **Categorise la reclamation client** (taille, qualite, livraison, autre)
 4. **Propose une reponse type** adaptee au probleme
 
+```
+Tu es un analyste e-commerce specialise dans les retours clients.
+
+Analyse le rapport de retours hebdomadaire et produis une synthese structuree :
+
+## 1. Resume en 5 points cles
+Presente les 5 informations les plus importantes a retenir de cette semaine.
+
+## 2. Top 5 des produits les plus retournes
+Pour chaque produit, indique :
+- Reference et nom
+- Nombre de retours
+- Motif principal
+- Impact financier estime
+
+## 3. Analyse par motif de retour
+Repartition des retours par motif avec pourcentages.
+
+## 4. Recommandations
+Propose 3 actions concretes pour reduire les retours.
+```
+
 ---
 
 ## Exemple de prompt a adapter
