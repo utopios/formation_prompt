@@ -1,0 +1,311 @@
+{
+  "version": "1.0",
+  "date_maj": "2024-01-15",
+  "arborescence": {
+    "Femme": {
+      "description": "Pret-a-porter femme",
+      "sous_categories": {
+        "Robes": {
+          "keywords": ["robe", "dress"],
+          "seuil_stock_alerte": 25
+        },
+        "Jupes": {
+          "keywords": ["jupe", "skirt"],
+          "seuil_stock_alerte": 20
+        },
+        "Tops": {
+          "keywords": ["top", "blouse", "debardeur", "cache-coeur"],
+          "seuil_stock_alerte": 30
+        },
+        "Pulls": {
+          "keywords": ["pull", "cardigan", "gilet", "maille"],
+          "seuil_stock_alerte": 20
+        },
+        "Vestes": {
+          "keywords": ["veste", "blazer", "blouson"],
+          "seuil_stock_alerte": 15
+        },
+        "Manteaux": {
+          "keywords": ["manteau", "parka", "trench", "impermeable", "doudoune"],
+          "seuil_stock_alerte": 12
+        },
+        "Pantalons": {
+          "keywords": ["pantalon", "chino", "fluide", "tailleur"],
+          "seuil_stock_alerte": 25
+        },
+        "Jeans": {
+          "keywords": ["jean", "denim"],
+          "seuil_stock_alerte": 30
+        },
+        "Shorts": {
+          "keywords": ["short"],
+          "seuil_stock_alerte": 25
+        },
+        "Combinaisons": {
+          "keywords": ["combinaison", "combi"],
+          "seuil_stock_alerte": 12
+        },
+        "Nuit": {
+          "keywords": ["pyjama", "nuisette", "chemise de nuit", "kimono"],
+          "seuil_stock_alerte": 20
+        },
+        "Bain": {
+          "keywords": ["peignoir", "maillot"],
+          "seuil_stock_alerte": 20
+        },
+        "Sous-vetements": {
+          "keywords": ["lingerie", "collant", "soutien"],
+          "seuil_stock_alerte": 50
+        }
+      }
+    },
+    "Homme": {
+      "description": "Pret-a-porter homme",
+      "sous_categories": {
+        "T-shirts": {
+          "keywords": ["t-shirt", "tee", "polo"],
+          "seuil_stock_alerte": 50
+        },
+        "Chemises": {
+          "keywords": ["chemise", "shirt"],
+          "seuil_stock_alerte": 30
+        },
+        "Polos": {
+          "keywords": ["polo"],
+          "seuil_stock_alerte": 30
+        },
+        "Pulls": {
+          "keywords": ["pull", "col roule", "maille"],
+          "seuil_stock_alerte": 20
+        },
+        "Sweats": {
+          "keywords": ["sweat", "hoodie", "capuche"],
+          "seuil_stock_alerte": 30
+        },
+        "Vestes": {
+          "keywords": ["veste", "blazer", "blouson", "bomber"],
+          "seuil_stock_alerte": 15
+        },
+        "Manteaux": {
+          "keywords": ["manteau", "parka", "doudoune"],
+          "seuil_stock_alerte": 12
+        },
+        "Pantalons": {
+          "keywords": ["pantalon", "chino", "costume", "jogging"],
+          "seuil_stock_alerte": 30
+        },
+        "Jeans": {
+          "keywords": ["jean", "denim"],
+          "seuil_stock_alerte": 30
+        },
+        "Shorts": {
+          "keywords": ["short", "bermuda"],
+          "seuil_stock_alerte": 30
+        },
+        "Costumes": {
+          "keywords": ["costume", "2 pieces"],
+          "seuil_stock_alerte": 10
+        },
+        "Sport": {
+          "keywords": ["sport", "fitness", "running"],
+          "seuil_stock_alerte": 40
+        },
+        "Sous-vetements": {
+          "keywords": ["boxer", "slip", "calecon"],
+          "seuil_stock_alerte": 80
+        },
+        "Chaussettes": {
+          "keywords": ["chaussette", "sock"],
+          "seuil_stock_alerte": 80
+        }
+      }
+    },
+    "Maison": {
+      "description": "Mobilier et decoration",
+      "sous_categories": {
+        "Canapes": {
+          "keywords": ["canape", "sofa", "convertible"],
+          "seuil_stock_alerte": 5
+        },
+        "Fauteuils": {
+          "keywords": ["fauteuil", "club", "relax"],
+          "seuil_stock_alerte": 5
+        },
+        "Tables": {
+          "keywords": ["table", "manger", "basse"],
+          "seuil_stock_alerte": 6
+        },
+        "Chaises": {
+          "keywords": ["chaise", "tabouret"],
+          "seuil_stock_alerte": 10
+        },
+        "Lits": {
+          "keywords": ["lit", "coffre", "tete de lit"],
+          "seuil_stock_alerte": 4
+        },
+        "Chevets": {
+          "keywords": ["chevet", "table de nuit"],
+          "seuil_stock_alerte": 15
+        },
+        "Armoires": {
+          "keywords": ["armoire", "penderie"],
+          "seuil_stock_alerte": 4
+        },
+        "Commodes": {
+          "keywords": ["commode", "tiroir"],
+          "seuil_stock_alerte": 5
+        },
+        "Bureaux": {
+          "keywords": ["bureau", "desk"],
+          "seuil_stock_alerte": 5
+        },
+        "Bibliotheques": {
+          "keywords": ["bibliotheque", "etagere"],
+          "seuil_stock_alerte": 5
+        },
+        "Rangement": {
+          "keywords": ["rangement", "boite", "panier", "caisse"],
+          "seuil_stock_alerte": 25
+        },
+        "Luminaires": {
+          "keywords": ["lampe", "luminaire", "lustre", "suspension"],
+          "seuil_stock_alerte": 15
+        },
+        "Tapis": {
+          "keywords": ["tapis", "moquette", "paillasson"],
+          "seuil_stock_alerte": 10
+        },
+        "Rideaux": {
+          "keywords": ["rideau", "voilage", "embrasse"],
+          "seuil_stock_alerte": 15
+        },
+        "Linge de lit": {
+          "keywords": ["housse", "drap", "couette", "oreiller", "taie"],
+          "seuil_stock_alerte": 20
+        },
+        "Linge de table": {
+          "keywords": ["nappe", "serviette", "chemin", "set"],
+          "seuil_stock_alerte": 25
+        },
+        "Salle de bain": {
+          "keywords": ["bain", "douche", "serviette", "tapis bain"],
+          "seuil_stock_alerte": 25
+        },
+        "Decoration": {
+          "keywords": ["cadre", "miroir", "vase", "bougie", "objet"],
+          "seuil_stock_alerte": 30
+        },
+        "Vaisselle": {
+          "keywords": ["assiette", "verre", "couvert", "tasse"],
+          "seuil_stock_alerte": 25
+        },
+        "Bougies": {
+          "keywords": ["bougie", "parfumee", "led"],
+          "seuil_stock_alerte": 35
+        },
+        "Coussins": {
+          "keywords": ["coussin", "housse coussin"],
+          "seuil_stock_alerte": 30
+        },
+        "Plaids": {
+          "keywords": ["plaid", "couverture"],
+          "seuil_stock_alerte": 20
+        },
+        "Poufs": {
+          "keywords": ["pouf", "repose-pied"],
+          "seuil_stock_alerte": 12
+        },
+        "Housses": {
+          "keywords": ["housse canape", "protection"],
+          "seuil_stock_alerte": 15
+        },
+        "Consoles": {
+          "keywords": ["console", "entree"],
+          "seuil_stock_alerte": 6
+        },
+        "Banquettes": {
+          "keywords": ["banquette", "banc"],
+          "seuil_stock_alerte": 5
+        },
+        "Meubles TV": {
+          "keywords": ["meuble tv", "media"],
+          "seuil_stock_alerte": 6
+        },
+        "Miroirs": {
+          "keywords": ["miroir", "psyche"],
+          "seuil_stock_alerte": 12
+        },
+        "Vases": {
+          "keywords": ["vase", "cache-pot"],
+          "seuil_stock_alerte": 30
+        }
+      }
+    },
+    "Accessoires": {
+      "description": "Accessoires mode",
+      "sous_categories": {
+        "Sacs": {
+          "keywords": ["sac", "pochette", "cabas", "bandouliere"],
+          "seuil_stock_alerte": 25
+        },
+        "Echarpes": {
+          "keywords": ["echarpe", "etole"],
+          "seuil_stock_alerte": 30
+        },
+        "Foulards": {
+          "keywords": ["foulard", "carre"],
+          "seuil_stock_alerte": 30
+        },
+        "Bonnets": {
+          "keywords": ["bonnet", "beret"],
+          "seuil_stock_alerte": 40
+        },
+        "Gants": {
+          "keywords": ["gant", "mitaine"],
+          "seuil_stock_alerte": 40
+        },
+        "Ceintures": {
+          "keywords": ["ceinture", "belt"],
+          "seuil_stock_alerte": 40
+        },
+        "Bijoux": {
+          "keywords": ["bijou", "collier", "bracelet", "boucle"],
+          "seuil_stock_alerte": 35
+        },
+        "Chaussures": {
+          "keywords": ["chaussure", "basket", "escarpin", "mocassin", "bottine", "sandale"],
+          "seuil_stock_alerte": 25
+        },
+        "Parapluies": {
+          "keywords": ["parapluie"],
+          "seuil_stock_alerte": 35
+        },
+        "Rangement": {
+          "keywords": ["boite bijoux", "porte-bijoux"],
+          "seuil_stock_alerte": 25
+        }
+      }
+    },
+    "Enfant": {
+      "description": "Vetements et accessoires enfant",
+      "sous_categories": {
+        "Bebe": {
+          "keywords": ["bebe", "body", "pyjama bebe", "naissance"],
+          "seuil_stock_alerte": 35
+        }
+      }
+    }
+  },
+  "mapping_fournisseurs": {
+    "TextilEurope": ["Femme", "Homme"],
+    "CashmereLux": ["Femme", "Homme", "Maison"],
+    "NordikHome": ["Maison"],
+    "DecoTex": ["Maison"],
+    "LinenHouse": ["Maison"],
+    "BasicWear": ["Homme", "Femme", "Accessoires"],
+    "DenimPro": ["Femme", "Homme"],
+    "ShoeFact": ["Accessoires"],
+    "LeatherCraft": ["Homme", "Accessoires"],
+    "KidzBaby": ["Enfant"]
+  }
+}

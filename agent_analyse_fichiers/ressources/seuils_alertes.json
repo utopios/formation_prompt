@@ -1,0 +1,152 @@
+{
+  "version": "1.0",
+  "date_maj": "2024-01-15",
+  "description": "Seuils d'alertes pour la detection d'anomalies e-commerce",
+
+  "performance_produit": {
+    "taux_retour": {
+      "critique": 15.0,
+      "alerte": 10.0,
+      "surveillance": 5.0,
+      "description": "Pourcentage de retours par rapport aux ventes"
+    },
+    "note_avis": {
+      "critique": 2.0,
+      "alerte": 3.0,
+      "description": "Note moyenne des avis clients (sur 5)"
+    }
+  },
+
+  "stock": {
+    "rupture_imminente": {
+      "seuil": 5,
+      "description": "Stock critique necessitant une action immediate"
+    },
+    "alerte_reappro": {
+      "multiplicateur": 1.5,
+      "description": "Stock < seuil_alerte * multiplicateur"
+    },
+    "surstock": {
+      "multiplicateur": 10,
+      "description": "Stock > seuil_alerte * multiplicateur (immobilisation)"
+    }
+  },
+
+  "ventes": {
+    "baisse_ca_significative": {
+      "seuil": 20.0,
+      "description": "Baisse de CA par rapport a la moyenne (en %)"
+    },
+    "hausse_ca_significative": {
+      "seuil": 50.0,
+      "description": "Hausse de CA par rapport a la moyenne (en %)"
+    },
+    "panier_anormal": {
+      "multiplicateur_min": 0.2,
+      "multiplicateur_max": 3.0,
+      "description": "Panier < 0.2x ou > 3x la moyenne"
+    }
+  },
+
+  "commandes": {
+    "taux_annulation_alerte": {
+      "seuil": 5.0,
+      "description": "Pourcentage de commandes annulees"
+    },
+    "delai_preparation_alerte": {
+      "heures": 48,
+      "description": "Commande en preparation depuis plus de 48h"
+    }
+  },
+
+  "retours": {
+    "concentration_motif": {
+      "seuil": 30.0,
+      "description": "Un motif represente plus de 30% des retours d'un produit"
+    },
+    "cout_retour_estime": {
+      "frais_logistique": 10.0,
+      "frais_reconditionnement": 5.0,
+      "description": "Couts fixes estimes par retour (EUR)"
+    }
+  },
+
+  "categories": {
+    "sous_performance": {
+      "seuil_ca": -20.0,
+      "seuil_volume": -15.0,
+      "description": "Categorie en baisse vs periode precedente"
+    },
+    "sur_performance": {
+      "seuil_ca": 30.0,
+      "seuil_volume": 25.0,
+      "description": "Categorie en forte hausse"
+    }
+  },
+
+  "fournisseurs": {
+    "taux_defaut_alerte": {
+      "seuil": 5.0,
+      "description": "Pourcentage de produits avec defaut de fabrication"
+    },
+    "delai_livraison_alerte": {
+      "jours": 5,
+      "description": "Retard moyen de livraison fournisseur"
+    }
+  },
+
+  "priorites_alertes": {
+    "critique": {
+      "niveau": 1,
+      "delai_action": "immediat",
+      "notification": ["direction", "category_manager", "qualite"],
+      "couleur": "rouge"
+    },
+    "haute": {
+      "niveau": 2,
+      "delai_action": "24h",
+      "notification": ["category_manager"],
+      "couleur": "orange"
+    },
+    "moyenne": {
+      "niveau": 3,
+      "delai_action": "72h",
+      "notification": ["equipe_produit"],
+      "couleur": "jaune"
+    },
+    "basse": {
+      "niveau": 4,
+      "delai_action": "semaine",
+      "notification": [],
+      "couleur": "bleu"
+    }
+  },
+
+  "regles_combinaison": {
+    "produit_a_retirer": {
+      "conditions": [
+        "taux_retour > 20%",
+        "note_avis < 2",
+        "motif_qualite > 50%"
+      ],
+      "action": "Retrait catalogue",
+      "priorite": "critique"
+    },
+    "produit_a_surveiller": {
+      "conditions": [
+        "taux_retour > 10%",
+        "motif_taille > 40%"
+      ],
+      "action": "Revoir guide des tailles",
+      "priorite": "haute"
+    },
+    "opportunite_reappro": {
+      "conditions": [
+        "stock < seuil_alerte",
+        "ventes_semaine > moyenne * 1.5"
+      ],
+      "action": "Reappro urgente",
+      "priorite": "haute"
+    }
+  }
+}
