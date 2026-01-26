@@ -42,6 +42,28 @@ Creez un prompt pour que l'agent extraie de chaque fiche produit :
 
 **Format de sortie attendu** : Un tableau recapitulatif simple
 
+```
+Tu es un assistant specialise dans l'analyse de fiches produits e-commerce.
+
+Je vais te fournir une fiche produit au format PDF. Analyse-la et extrais les informations suivantes :
+
+1. **Reference produit (SKU)** : le code unique du produit
+2. **Nom du produit** : le libelle commercial complet
+3. **Categorie** : Vetement, Meuble, ou Linge de maison
+4. **Composition/Materiaux** : les matieres utilisees avec leurs pourcentages
+5. **Dimensions/Tailles** : les dimensions ou tailles disponibles
+6. **Prix d'achat HT** : le prix auquel on achete au fournisseur
+7. **Prix de vente TTC** : le prix de vente au client final
+8. **Fournisseur** : nom et pays du fournisseur
+9. **Pays d'origine** : lieu de fabrication
+10. **Certifications** : labels et normes (Oeko-Tex, REACH, FSC, etc.)
+
+Presente les resultats dans un tableau a deux colonnes (Champ | Valeur).
+Si une information est absente du document, indique "Non specifie".
+Je veux récupérer le résultat en fichier excel.
+```
+
+
 ---
 
 ### Partie 2 : Analyse du bon de commande (30%)
@@ -52,6 +74,43 @@ Creez un prompt pour que l'agent :
 2. **Calcule le montant total** de la commande
 3. **Identifie les informations de livraison** (date, adresse)
 4. **Detecte les eventuelles anomalies** (prix inhabituels, quantites elevees)
+
+```
+Tu es un assistant specialise dans l'analyse de bons de commande fournisseurs.
+
+Analyse le bon de commande PDF fourni et produis un rapport structure :
+
+## 1. Liste des produits commandes
+Pour chaque ligne, indique :
+- Reference
+- Designation
+- Coloris
+- Quantite
+- Prix unitaire HT
+- Total ligne HT
+
+## 2. Recapitulatif financier
+- Total HT avant remise
+- Remise appliquee (montant et pourcentage)
+- Total HT apres remise
+- TVA
+- Total TTC
+
+## 3. Informations de livraison
+- Fournisseur (nom et adresse)
+- Adresse de livraison
+- Date de livraison souhaitee
+- Mode de transport
+- Incoterm
+
+## 4. Alertes et anomalies
+Signale si tu detectes :
+- Des quantites inhabituellement elevees (>200 unites)
+- Des montants importants (>5000 EUR par ligne)
+- Des delais de livraison courts (<15 jours)
+- Toute autre anomalie
+```
+
 
 ---
 
